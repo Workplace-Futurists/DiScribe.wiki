@@ -6,9 +6,9 @@ Welcome to the Wiki Site of Discribe - Product of Workplace Futurists. This is a
 
 ### [Release Notes](./release-notes)
 
-## Source Code Repository
+### [Source Code Repository](https://gitlab.com/team-workplace-futurists/cs319-2019w1-hsbc/tree/master)
 
-## Installation, Deployment, Usage Documentation
+### [Installation, Deployment, Usage Documentation](./instructions/)
 
 ## Previous and Updated Course Project Documents
 
