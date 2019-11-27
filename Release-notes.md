@@ -13,12 +13,14 @@ Initial Release.
 - Voice detection components.
 - Auto email system: auto invitation emails for Webex meeting and voice profile registration, auto summary email with minutes attached. 
 - Meeting database. 
+- Documentations. 
 
 ### Website location:
 [https://discribe-cs319.westus.cloudapp.azure.com]([https://discribe-cs319.westus.cloudapp.azure.com/)
 
 ### Planned release for warranty period:
 
+- Updated Documentations including updated design architecture diagram. 
 - Create Webex meeting from outlook. 
 - Schedule from within outlook. 
 - Meeting archive database. 
