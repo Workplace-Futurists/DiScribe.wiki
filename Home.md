@@ -1,12 +1,10 @@
-# Welcome to the Wiki Site of Discribe - Product of Workplace Futurists
+# Discribe - a Product of Workplace Futurists
 
-We index all documentations related to our project here. 
+Welcome to the Wiki Site of Discribe - Product of Workplace Futurists. This is a UBC CPSC319 course project created for HSBC.  
 
-Sections:
+## Sections
 
-## Release Notes
-
-[Release Notes](./release-notes)
+### [Release Notes](./release-notes)
 
 ## Source Code Repository
 
