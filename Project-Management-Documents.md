@@ -9,3 +9,9 @@
 
 4. Design Document
 [DesignDoc_HSBC_WorkplaceFuturists_Extended_Notable_Risks.pdf](uploads/af0e192fe2298ff4678d92516d81e99a/DesignDoc_HSBC_WorkplaceFuturists_Extended_Notable_Risks.pdf)
+
+5. Midterm Check-in PowerPoint Slides
+
+
+6. Midterm Check-in Meeting Minute
+[MidtermMeetingMinutes_WorkplaceFuturists_v2.pdf](uploads/187c47c93d4883135356f824a054ec22/MidtermMeetingMinutes_WorkplaceFuturists_v2.pdf)
