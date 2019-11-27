@@ -21,6 +21,7 @@ Initial Release.
 ### Planned release for warranty period:
 
 - Updated Documentations including updated design architecture diagram. 
+- Improved features on audio profile registration page. 
 - Create Webex meeting from outlook. 
 - Schedule from within outlook. 
 - Meeting archive database. 
