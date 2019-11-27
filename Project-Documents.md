@@ -1,0 +1,11 @@
+1. Terms of Reference
+[TOR_HSBC_WorkplaceFuturists.pdf](uploads/da53130651e6b8545245fb822c6b4219/TOR_HSBC_WorkplaceFuturists.pdf)
+
+2. Project Plan
+[ProjectPlan_HSBC_WorkplaceFuturists_v2.pdf](uploads/732a217881406d920edf8e3bfe15188a/ProjectPlan_HSBC_WorkplaceFuturists_v2.pdf)
+
+3. Requirements
+[BRD_HSBC_WorkplaceFuturists.pdf](uploads/f457edf45fd08d07d35c43fbcaedd121/BRD_HSBC_WorkplaceFuturists.pdf)
+
+4. Design Document
+[DesignDoc_HSBC_WorkplaceFuturists_Extended_Notable_Risks.pdf](uploads/af0e192fe2298ff4678d92516d81e99a/DesignDoc_HSBC_WorkplaceFuturists_Extended_Notable_Risks.pdf)
