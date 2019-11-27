@@ -7,6 +7,7 @@ Initial Release.
 #### Components included:
 
 - Website for creating Webex meeting and invite attendees, as well as registering audio profile.  
+- Automatic invitation of attendees and invitation to register audio profiles.  
 - Scheduling via auto-generated Windows Task Scheduler. 
 - Auto initiation of bot for calling in and recording meetings. 
 - Transcription components.
