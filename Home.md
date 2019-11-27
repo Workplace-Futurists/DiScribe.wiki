@@ -1,1 +1,2 @@
-Hi! This is where all the ***Wiki*** stuffs gonna be!
+Welcome to the Wiki page of ***Discriber***, created by ***Workplace Futurists***. 
+
