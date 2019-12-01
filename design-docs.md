@@ -1,0 +1,29 @@
+# Technical Design Documents
+
+## Software Components Design
+[Oloff to fill in - either as an attached doc or another wiki page]
+
+## Website structure design
+[Kay to fill in - either as an attached doc or another wiki page]
+
+## Database Design
+[Kay to fill in - either as an attached doc or another wiki page]
+
+## Dialer Design
+[Levana and Ismail to fill in - either as an attached doc or another wiki page]
+
+## Transcriber Design
+[Kay to fill in - either as an attached doc or another wiki page]
+
+## Voice Recognizer Design
+[Oloff to fill in - either as an attached doc or another wiki page]
+
+## Emailing and Meeting Logistics Tools
+[Kevin to fill in - either as an attached doc or another wiki page]
+
+## Audio Format Standardise, Scheduling, Stored Procedure Design
+[Oloff to fill in - either as an attached doc or another wiki page]
+
+## Code Structure Design
+[Jin to fill in - either as an attached doc or another wiki page]
+
