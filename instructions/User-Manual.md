@@ -1,3 +1,36 @@
 # User Manual
 In this section, we show how the daily work process is like using DiScribe. 
 
+### Userflow for the DiScribe System
+
+### 1a) Schedule Meeting from our website
+
+1. Go to https://discribe-cs319.westus.cloudapp.azure.com/
+
+Make sure to confirm that you are willing to enter the website when your browser shows security concerns. (There is a security warning because we are using a self-signed SSL certificate). 
+
+2. From the site, click on "Schedule a Meeting”, either from the page hyper-link, or from top right menu. 
+This will open a form where you can schedule your meeting in a new tab:
+
+![user_man_website_nav](uploads/dd0d077fc7850fb8a5aa683501942c3f/user_man_website_nav.PNG)
+
+3. Fill in all required fields for scheduling your meeting, add your meeting participants, and our DiScribe Bot so they can join and to record and transcribe your meeting minutes. Then click on create to submit the form:
+
+![user_man_website_sched_meeting](uploads/aeaa7e032f034aa924fde4c73ed4bbec/user_man_website_sched_meeting.png)
+
+### 1b) Schedule Meeting from the WebEx website
+TODO:
+https://www.webex.com/ with: Username: kengqiangmk@gmail.com, and password: Cs319_APP:
+
+
+If everything goes smoothly, you should receive one or both of the following emails:
+1.  An invitation from Webex regarding participating the meeting. 
+2.  An invitation to register your voice if you have not created an audio profile in the DiScribe database yet.
+
+### 2) Registering your Unique Audio Profile.
+
+1. After receiving a registration link, you can click the link to navigate to the following page. You will find your email address is already filled in the registration form for you:
+
+
+2. Click on “Record” button and start reading the text in the text box above the “Record” button. This is to make sure that DiScribe has enough voice data to accurately assign your audio profile:
+
