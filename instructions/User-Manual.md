@@ -46,3 +46,14 @@ There will also be a **Save** link, which you can click to download your voice f
 4. Click on the **Register Audio Profile** button to register your audio profile into the DiScribe database:
 
 
+### 3) Start and join your meeting.
+
+Open and start your WebEx meeting before the scheduled meeting time. The DiScribe Bot will join punctually right at the start of the scheduled meeting, so if the meeting has not been started by the scheduled time, it will miss its window to join.
+
+The DiScribe Bot will continue to listen in and record the meeting until the  meeting has ended, or until the meeting moderator has expelled it from the meeting. (Please remember to expel the bot when testing, so the Workplace Futurists Team does not incur extra Twilio storage costs for the meeting recording length)
+
+### 4) End your Meeting and receive your Meeting Minutes.
+
+After ending the meeting, a copy of the meeting recording will be sent to the DiScribe Meeting for Voice Identification and Transcription. Post-transcription, the meeting minutes will be emailed to all the participants.
+
+##### Happy Testing!
