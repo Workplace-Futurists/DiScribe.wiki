@@ -34,3 +34,15 @@ If everything goes smoothly, you should receive one or both of the following ema
 
 2. Click on “Record” button and start reading the text in the text box above the “Record” button. This is to make sure that DiScribe has enough voice data to accurately assign your audio profile:
 
+3. Once you are finished reading, click on the “Stop” button, and you will see an audio box gradually loading. Wait until it is fully loaded (it can take some of time). This is where the wav file is converted into a byte array before being retrieved.
+
+a. Before the audio file is fully loaded:
+
+b. After the audio file is fully loaded:
+
+After the voice file has fully loaded, the **Audio Recording Field** will also have some value that you can ignore. At this point the **Audio Recording Field** is read-only, so you won’t be able to change it. 
+There will also be a **Save** link, which you can click to download your voice file.
+ 
+4. Click on the **Register Audio Profile** button to register your audio profile into the DiScribe database:
+
+
