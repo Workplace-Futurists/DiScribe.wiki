@@ -1,3 +1,3 @@
 # User Manual
-In this section, we show how daily work process is like using the Discribe solution. 
+In this section, we show how the daily work process is like using DiScribe. 
 
