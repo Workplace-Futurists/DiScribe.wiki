@@ -9,7 +9,7 @@ In this section, we show how the daily work process is like using DiScribe.
 
 Make sure to confirm that you are willing to enter the website when your browser shows security concerns. (There is a security warning because we are using a self-signed SSL certificate). 
 
-2. From the site, click on "Schedule a Meeting”, either from the page hyper-link, or from top right menu. 
+2. From the site, click on **Schedule a Meeting**, either from the page hyper-link, or from the top right menu. 
 This will open a form where you can schedule your meeting in a new tab:
 
 ![user_man_website_nav](uploads/dd0d077fc7850fb8a5aa683501942c3f/user_man_website_nav.PNG)
@@ -32,9 +32,9 @@ If everything goes smoothly, you should receive one or both of the following ema
 1. After receiving a registration link, you can click the link to navigate to the following page. You will find your email address is already filled in the registration form for you:
 
 
-2. Click on “Record” button and start reading the text in the text box above the “Record” button. This is to make sure that DiScribe has enough voice data to accurately assign your audio profile:
+2. Click on **Record** button and start reading the text in the text box above the “Record” button. This is to make sure that DiScribe has enough voice data to accurately assign your audio profile:
 
-3. Once you are finished reading, click on the “Stop” button, and you will see an audio box gradually loading. Wait until it is fully loaded (it can take some of time). This is where the wav file is converted into a byte array before being retrieved.
+3. Once you are finished reading, click on the **Stop** button, and you will see an audio box gradually loading. Wait until it is fully loaded (it can take some of time). This is where the wav file is converted into a byte array before being retrieved.
 
 a. Before the audio file is fully loaded:
 
