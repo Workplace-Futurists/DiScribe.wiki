@@ -1,4 +1,4 @@
-# Deploy and Install DiScribe
+# Install and Deploy DiScribe
 
 #### What you will need:
 A bash terminal ex. [Git Bash](https://www.google.com/url?q=https://git-scm.com/downloads&sa=D&source=hangouts&ust=1575318543310000&usg=AFQjCNFhbSULZD7wHOdWmIxkRBApBtG4WA)
@@ -7,7 +7,7 @@ And [Visual Studio Community 2019](https://www.google.com/url?q=https://visualst
 
 ![vs_community_2019_settings](uploads/4e1812899df75853675c0e5318076dd7/vs_community_2019_settings.PNG)
 
-Make sure you have access to our gitlab repository, and have [set up your ssh key](page-slug) in preparations to clone the repository.
+Make sure you have access to our gitlab repository, and have [set up your ssh key](Set up your account SSH key on GitLab) in preparations to clone the repository.
 
 #### Steps
 1) Navigate to our main projects page [here](https://gitlab.com/team-workplace-futurists/cs319-2019w1-hsbc), and clone the repository into your folder of choice.
