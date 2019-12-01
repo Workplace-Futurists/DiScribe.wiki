@@ -8,7 +8,7 @@ Welcome to the Wiki Site of ***Discribe*** - a Product of team ***Workplace Futu
 
 ### [Source Code Repository](https://gitlab.com/team-workplace-futurists/cs319-2019w1-hsbc/tree/master)
 
-### [Installation, Deployment, Usage Documentation](./instructions)
+### [Installation and Deployment Documentation](./instructions)
 
 ### [Project Documents](./proj-docs)
 
