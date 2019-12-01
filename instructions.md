@@ -1,3 +1,5 @@
 # Instructions
 
-## [Installation Guide](./instructions/installation-guide)
+## [Installation and Deployment Guide](./instructions/installation-guide)
+
+## [User Manual](./instructions/User Manual)
