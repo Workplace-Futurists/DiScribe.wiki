@@ -10,5 +10,5 @@ Welcome to the Wiki Site of ***Discribe*** - a Product of team ***Workplace Futu
 
 ### [Installation and Deployment Documentation](./instructions)
 
-### [Project Documents](./proj-docs)
+### [Project Documents](./Project_Management_Docs)
 
