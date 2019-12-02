@@ -85,3 +85,5 @@ To Deploy to an Azure environment, provided you have all authorizations and auth
 And the publish settings should be as follows:
 
 ![Publish_Main_8](uploads/0a0717ce5ed8e7fa8eab7c19cc80dab3/Publish_Main_8.PNG)
+
+To Be Continued... More Instructions will come...
