@@ -56,11 +56,32 @@ Change to "Folder Option" (for now, we plan to make it a WebJob Deployment in th
 A publish profile shows up, click on "Edit":
 ![Publish_Main_4](uploads/b99c038c3c7dc94bd1338e5bf27c8775/Publish_Main_4.PNG)
 
-Makesure the configuration is exactly the same as the screenshot for the highlighted fields:
+Makesure the configuration is exactly the same as the screenshot for the highlighted fields, and click on "Save":
 ![Publish_Main_5](uploads/c824cb59cce3df61af0ffed725236d5f/Publish_Main_5.PNG)
+
+After profile saved, click on "Publish" so the publish to folder process starts:
+![Publish_Main_6](uploads/16c4ffb1dd3cad056904ba173a32eb40/Publish_Main_6.PNG)
+
+After publish completes, go to Windows command line console, "cd" into the directory that was the destination of your publish (keep all files intact in that directory), and run "Main.exe". 
+![Publish_Main_7](uploads/a5b6ac7d776c5d01e2c7317d4d86e768/Publish_Main_7.PNG)
+
+Then leave the Main running (Do not close it or turn it off please!). And you can go on with daily meeting scheduling, following the instructions in our user manual. 
 
 ## Website Deployment
 
 The current already-deployed website can be found at https://discribe-cs319.westus.cloudapp.azure.com/
 
-*Website deployment guide is coming soon*.
+Since we have made our Main.exe schedule project to reference this webiste that we created, mentioned above, we do not see a point for you to test deploy the website, as our website is likely online 24/7, however i you do really hope to try the publish of the webiste, please:
+ 
+- Make sure you have access to a hosting service (we use Azure)
+- If you are deploying to Azure service or Azure virtual machine, please make sure you have an Azure account 
+
+- ***Note if you are deploying to your own hosting service, please let us know, we need to change some Main.exe settings for you to point to the right website***. 
+
+To Deploy to an Azure environment, provided you have all authorizations and authentications ready, please right click the WebMVC project in our solution, and select "publish". 
+
+***Also note, you will need to registered a https certificate to ensure our Audio registration recording to work***
+
+And the publish settings should be as follows:
+
+![Publish_Main_8](uploads/0a0717ce5ed8e7fa8eab7c19cc80dab3/Publish_Main_8.PNG)
