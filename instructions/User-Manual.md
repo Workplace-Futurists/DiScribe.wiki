@@ -74,6 +74,8 @@ There will also be a **Save** link, which you can click to download your voice f
 
 Open and start your WebEx meeting before the scheduled meeting time. The DiScribe Bot will join punctually right at the start of the scheduled meeting, so if the meeting has not been started by the scheduled time, it will miss its window to join.
 
+![webex_start_meeting](uploads/177a118839f4ff84522626187708513e/webex_start_meeting.png)
+
 The DiScribe Bot will continue to listen in and record the meeting until the  meeting has ended, or until the meeting moderator has expelled it from the meeting. (Please remember to expel the bot when testing, so the Workplace Futurists Team does not incur extra Twilio storage costs for the meeting recording length)
 
 ### 4) End your Meeting and receive your Meeting Minutes.
