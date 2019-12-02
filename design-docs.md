@@ -10,7 +10,8 @@
 [Kay to fill in - either as an attached doc or another wiki page]
 
 ## Dialer Design
-[Levana and Ismail to fill in - either as an attached doc or another wiki page]
+[Dialer Controller](Dialer Controller)
+[Recording Controller](Recording Controller)
 
 ## Transcriber Design
 [Kay to fill in - either as an attached doc or another wiki page]
