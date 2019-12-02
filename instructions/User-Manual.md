@@ -22,7 +22,7 @@ This will open a form where you can schedule your meeting in a new tab:
 
 ### 1b) Schedule Meeting from Outlook or the WebEx website
 
-To Schedule meeting from outlook, you can do what you always do: using the outlook WebEx plugin, **but in addition, make sure to always include our bot email to the receipients list***
+To Schedule meeting from outlook, you can do what you always do: using the outlook WebEx plugin, **but in addition, make sure to always include our bot email to the receipients list, our bot email address is: levana@workplacefupurists.onmicrosoft.com***
 ![outlook_img](uploads/3536a7a58317781f258886b6b341cfa1/outlook_img.png)
 
 1. Head to https://www.webex.com and click the **Sign in** button at the top right of the page. 
