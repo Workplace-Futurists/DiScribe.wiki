@@ -16,13 +16,19 @@ Initial Release.
 - Meeting database. 
 - Documentations. 
 
+### Update December 2, 2019
+
+- Create Webex meeting from outlook. 
+- Schedule from within outlook.
+- Improved features on audio profile registration page (Timer countdown, lock button etc.).   
+
 ### Website location:
 [https://discribe-cs319.westus.cloudapp.azure.com]([https://discribe-cs319.westus.cloudapp.azure.com/)
 
 ### Planned release for warranty period:
 
 - Updated Documentations including updated design architecture diagram. 
-- Improved features on audio profile registration page. 
-- Create Webex meeting from outlook. 
-- Schedule from within outlook. 
-- Meeting archive database. 
+- Complete the implementation for Meeting archive database. 
+- Provide option for Voice recognition via Google API (User can choose google or Azure).
+- Deploy application to Azure WebJobs.
+- If time permits: automated test, automated deployment. 
