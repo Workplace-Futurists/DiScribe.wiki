@@ -44,4 +44,9 @@ After VS 2019 loads, you should see something similar to this interface. Notice 
 
 ![visual_studio_interface](uploads/84b979ce5b13dcab4dc13c8573e07e78/visual_studio_interface.PNG)
 
+Now you need to deploy the project. Besites the website(which is already published), we only need to deploy one project: the Main, which will incorporate all features needed for running scheduled check, calling in meetings, recording, transcribing and voice recognition, and corresponding emails. 
+
+Here is what to do, right click on the Main project, and select Publish:
+![pubdropdown](uploads/3ea52e57e3e394ea2811c7814f86356d/pubdropdown.png)
+
 ## Website Deployment
