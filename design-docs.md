@@ -10,9 +10,9 @@
 [Kay to fill in - either as an attached doc or another wiki page]
 
 ## Dialer Design
-[Dialer Controller](Dialer Controller)
+[Dialer Controller](../design-docs/Dialer Controller)
 
-[Recording Controller](Recording Controller)
+[Recording Controller](../design-docs/Recording Controller)
 
 ## Transcriber Design
 [Kay to fill in - either as an attached doc or another wiki page]
