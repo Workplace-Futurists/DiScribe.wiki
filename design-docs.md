@@ -21,7 +21,7 @@
 [Oloff to fill in - either as an attached doc or another wiki page]
 
 ## Emailing and Meeting Logistics Tools
-[Email Controller](Email Controller)
+[Email Sender](Email Sender)
 
 [Meeting Controller](Meeting Controller)
 
