@@ -3,7 +3,7 @@ In this section, we show how the daily work process is like using DiScribe.
 
 ### Userflow for the DiScribe System
 
-**Note We provide two options to schedule a meeting 1a), Schedule through DiscribeWeb; 1b) Schedule through Outlook.**
+**Note We provide two options to schedule a meeting 1a), Schedule through DiscribeWeb; 1b) Schedule through Outlook or WebEx website.**
 
 ### 1a) Schedule Meeting from our website
 
@@ -20,7 +20,10 @@ This will open a form where you can schedule your meeting in a new tab:
 
 ![user_man_website_sched_meeting](uploads/aeaa7e032f034aa924fde4c73ed4bbec/user_man_website_sched_meeting.png)
 
-### 1b) Schedule Meeting from the WebEx website
+### 1b) Schedule Meeting from Outlook or the WebEx website
+
+To Schedule meeting from outlook, you can do what you always do: using the outlook WebEx plugin, **but in addition, make sure to always include our bot email to the receipients list***
+![outlook_img](uploads/3536a7a58317781f258886b6b341cfa1/outlook_img.png)
 
 1. Head to https://www.webex.com and click the **Sign in** button at the top right of the page. 
 
