@@ -47,7 +47,17 @@ After VS 2019 loads, you should see something similar to this interface. Notice 
 Now you need to deploy the project. Besides the website (which is already published), we only need to deploy one project, **Main**, which will incorporate all the features needed for running scheduled inbox checks, calling meetings, recording, transcribing, voice recognition, and sending corresponding emails. 
 
 Here is what to do, right click on the Main project, and select Publish:
+![Main](uploads/ac5a27f01ebce08454b527ec85d44013/Main.PNG)
 ![pubdropdown](uploads/3ea52e57e3e394ea2811c7814f86356d/pubdropdown.png)
+
+Change to "Folder Option" (for now, we plan to make it a WebJob Deployment in the near future), browse to where youd like to create the executable publish folder, and click on "Create Profile":
+![Publish_Main_3](uploads/b9fef75228c91f86363e7b0f722853b1/Publish_Main_3.PNG)
+
+A publish profile shows up, click on "Edit":
+![Publish_Main_4](uploads/b99c038c3c7dc94bd1338e5bf27c8775/Publish_Main_4.PNG)
+
+Makesure the configuration is exactly the same as the screenshot for the highlighted fields:
+![Publish_Main_5](uploads/c824cb59cce3df61af0ffed725236d5f/Publish_Main_5.PNG)
 
 ## Website Deployment
 
