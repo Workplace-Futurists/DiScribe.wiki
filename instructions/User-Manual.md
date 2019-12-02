@@ -20,8 +20,23 @@ This will open a form where you can schedule your meeting in a new tab:
 
 ### 1b) Schedule Meeting from the WebEx website
 
-Head to https://www.webex.com and sign in using: Username: kengqiangmk@gmail.com, and password: Cs319_APP. You will prompted to pick which of Webex services you would like to use. Select Webex Meetings, and sign in. From there you will have two options, start a meeting, and schedule a meeting. Choose schedule a meeting, and fill in all required fields. Make sure to include our bots email in the participants list: levana@workplacefupurists.onmicrosoft.com. Press start and you should be all set. 
+1. Head to https://www.webex.com and sign in using your own WebEx Account or the DiScribe WebEx account: 
+    * Username: kengqiangmk@gmail.com
+    * Password: Cs319_APP 
 
+You will prompted to pick which of Webex services you would like to use. 
+
+2. Select Webex Meetings, and sign in.
+
+From here you will have two options, start a meeting, and schedule a meeting. 
+
+3. Choose schedule a meeting, and fill in all required fields. Make sure to include our bot's email in the participants list: 
+    * DiScribe Bot Email: `levana@workplacefupurists.onmicrosoft.com` 
+
+
+4. Press start and you should be all set. 
+
+#### After WebEx Meeting Scheduling
 
 If everything goes smoothly, you should receive one or both of the following emails:
 1.  An invitation from Webex regarding participating the meeting. 
