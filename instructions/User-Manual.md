@@ -3,6 +3,8 @@ In this section, we show how the daily work process is like using DiScribe.
 
 ### Userflow for the DiScribe System
 
+*** Note We provide two options to schedule a meeting 1a), Schedule through DiscribeWeb; 1b) Schedule through outlook. ***
+
 ### 1a) Schedule Meeting from our website
 
 1. Go to https://discribe-cs319.westus.cloudapp.azure.com/
