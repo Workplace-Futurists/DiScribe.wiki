@@ -78,6 +78,8 @@ Open and start your WebEx meeting before the scheduled meeting time. The DiScrib
 
 The DiScribe Bot will continue to listen in and record the meeting until the  meeting has ended, or until the meeting moderator has expelled it from the meeting. (Please remember to expel the bot when testing, so the Workplace Futurists Team does not incur extra Twilio storage costs for the meeting recording length)
 
+![webex_expel_bot](uploads/651cfeb923c92da4f97e63511f2e5900/webex_expel_bot.PNG)![webex_end_meeting](uploads/c659526e08b4f0df29c63265807928a3/webex_end_meeting.PNG)
+
 ### 4) End your Meeting and receive your Meeting Minutes.
 
 After ending the meeting, a copy of the meeting recording will be sent to the DiScribe for Voice Identification and Transcription. Post-transcription, the meeting minutes will be emailed to all the participants.
