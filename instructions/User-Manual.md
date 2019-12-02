@@ -69,6 +69,6 @@ The DiScribe Bot will continue to listen in and record the meeting until the  me
 
 ### 4) End your Meeting and receive your Meeting Minutes.
 
-After ending the meeting, a copy of the meeting recording will be sent to the DiScribe Meeting for Voice Identification and Transcription. Post-transcription, the meeting minutes will be emailed to all the participants.
+After ending the meeting, a copy of the meeting recording will be sent to the DiScribe for Voice Identification and Transcription. Post-transcription, the meeting minutes will be emailed to all the participants.
 
 ##### Happy Testing!
