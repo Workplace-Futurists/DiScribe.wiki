@@ -21,11 +21,11 @@
 [Oloff to fill in - either as an attached doc or another wiki page]
 
 ## Emailing and Meeting Logistics Tools
-[Email Sender](Email Sender)
+[Email Sender](../design-docs/Email Sender)
 
-[Meeting Controller](Meeting Controller)
+[Meeting Controller](../design-docs/Meeting Controller)
 
-[XMLHelper](XMLHelper)
+[XMLHelper](../design-docs/XMLHelper)
 
 ## Audio Format Standardise, Scheduling, Stored Procedure Design
 [Oloff to fill in - either as an attached doc or another wiki page]
