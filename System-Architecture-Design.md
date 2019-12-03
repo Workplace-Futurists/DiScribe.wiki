@@ -1,0 +1,1 @@
+![System_Architecture_Design](uploads/605729c3fd199cfe3a3806144df1edb7/System_Architecture_Design.png)
