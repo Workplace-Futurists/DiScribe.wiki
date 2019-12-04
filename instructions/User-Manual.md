@@ -1,5 +1,6 @@
 # User Manual
 In this section, we show how the daily work process is like using DiScribe. 
+These actions can be taken while the Main.exe process is running somewhere. 
 
 ### Userflow for the DiScribe System
 
@@ -9,16 +10,29 @@ In this section, we show how the daily work process is like using DiScribe.
 
 1. Go to https://discribe-cs319.westus.cloudapp.azure.com/
 
-Make sure to confirm that you are willing to enter the website when your browser shows security concerns. (There is a security warning because we are using a self-signed SSL certificate). 
+Make sure to confirm that you are willing to enter the website when your browser shows security concerns. (There is a security warning because we are using a self-signed https SSL certificate). 
 
 2. From the site, click on **Schedule a Meeting**, either from the page hyper-link, or from the top right menu. 
 This will open a form where you can schedule your meeting in a new tab:
 
 ![user_man_website_nav](uploads/dd0d077fc7850fb8a5aa683501942c3f/user_man_website_nav.PNG)
 
-3. Fill in all required fields for scheduling your meeting, add your meeting participants, and our DiScribe Bot so they can join and to record and transcribe your meeting minutes. Then click on create to submit the form:
+3. Fill in all required fields for scheduling your meeting, add your meeting participants, and our **DiScribe Bot** so they can join and to record and transcribe your meeting minutes. Then click on create to submit the form:
 
 ![user_man_website_sched_meeting](uploads/aeaa7e032f034aa924fde4c73ed4bbec/user_man_website_sched_meeting.png)
+
+4. Once the meeting is scheduled, participants will receive the following emails:
+- Definitely will receive (Invitation to participate in meeting from WebEx):
+![5](uploads/0f8d0646ad82cf6a7d1c51886bf446e9/5.PNG)
+![6](uploads/749336eee91bb4fa7b9deca5dddd021c/6.PNG)
+
+- Definitely will receive (Email with a full link where you can click on and start the meeting as a host, without the need to register or login onto the WebEx website:
+![1](uploads/0bc732f7271f94c46c0923d197c52f46/1.PNG)
+![2](uploads/3d473c9994efdc76e65b75113f6be6d4/2.PNG)
+
+- Possibly receive, if your email address isn't registered in our database with an audio profile yet (Audio profile registration invitation):
+![3](uploads/1e147d93b152864fd257b007615b39e7/3.PNG)
+![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
 
 ### 1b) Schedule Meeting from Outlook or the WebEx website
 
