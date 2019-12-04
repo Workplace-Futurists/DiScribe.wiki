@@ -2,7 +2,9 @@
 In this section, we show how the daily work process is like using DiScribe. 
 These actions can be taken while the Main.exe process is running somewhere. 
 
-### Userflow for the DiScribe System
+## Userflow for the DiScribe System
+
+## I. Schedule a Meeting
 
 **Note We provide two options to schedule a meeting 1a), Schedule through DiscribeWeb; 1b) Schedule through Outlook or WebEx website.**
 
@@ -36,9 +38,20 @@ This will open a form where you can schedule your meeting in a new tab:
 
 ### 1b) Schedule Meeting from Outlook or the WebEx website
 
-To Schedule meeting from outlook, you can do what you always do: using the outlook WebEx plugin, **but in addition, make sure to always include our bot email to the receipients list, our bot email address is: levana@workplacefupurists.onmicrosoft.com***
+1 b).1: **To Schedule meeting from outlook**, you can do what you always do: using the outlook WebEx plugin, **but in addition, make sure to always include our bot email to the receipients list, our bot email address is: levana@workplacefupurists.onmicrosoft.com***
 ![outlook_img](uploads/3536a7a58317781f258886b6b341cfa1/outlook_img.png)
 
+Once you send out the invitation email from outlook, participants will receive the following emails shorly:
+
+- Definitely will receive (Invitation to participate in meeting from WebEx):
+![5](uploads/0f8d0646ad82cf6a7d1c51886bf446e9/5.PNG)
+![6](uploads/749336eee91bb4fa7b9deca5dddd021c/6.PNG)
+
+- Possibly receive, if your email address isn't registered in our database with an audio profile yet (Audio profile registration invitation):
+![3](uploads/1e147d93b152864fd257b007615b39e7/3.PNG)
+![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
+
+1b).2: **To Schedule meeting from WebEx website**,
 1. Head to https://www.webex.com and click the **Sign in** button at the top right of the page. 
 
 You will prompted to pick which of Webex services you would like to use. 
@@ -64,6 +77,17 @@ From here you will have two options, start a meeting, and schedule a meeting.
 
 4. Press start and you should be all set. 
 
+Once you send out the invitation email from outlook, participants will receive the following emails shorly:
+
+- Definitely will receive (Invitation to participate in meeting from WebEx):
+![5](uploads/0f8d0646ad82cf6a7d1c51886bf446e9/5.PNG)
+![6](uploads/749336eee91bb4fa7b9deca5dddd021c/6.PNG)
+
+- Possibly receive, if your email address isn't registered in our database with an audio profile yet (Audio profile registration invitation):
+![3](uploads/1e147d93b152864fd257b007615b39e7/3.PNG)
+![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
+
+
 #### After WebEx Meeting Scheduling
 
 If everything goes smoothly, you should receive one or both of the following emails:
@@ -87,6 +111,17 @@ After the voice file has fully loaded, the **Audio Recording Field** will also h
 There will also be a **Save** link, which you can click to download your voice file.
  
 4. Click on the **Register Audio Profile** button to register your audio profile into the DiScribe database:
+
+
+Once you send out the invitation email from outlook, participants will receive the following emails shorly:
+
+- Definitely will receive (Invitation to participate in meeting from WebEx):
+![5](uploads/0f8d0646ad82cf6a7d1c51886bf446e9/5.PNG)
+![6](uploads/749336eee91bb4fa7b9deca5dddd021c/6.PNG)
+
+- Possibly receive, if your email address isn't registered in our database with an audio profile yet (Audio profile registration invitation):
+![3](uploads/1e147d93b152864fd257b007615b39e7/3.PNG)
+![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
 
 
 ### 3) Start and join your meeting.
