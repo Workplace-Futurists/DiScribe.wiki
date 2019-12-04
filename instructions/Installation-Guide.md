@@ -1,5 +1,24 @@
 # Install and Deploy DiScribe
 
+**This project is based on Microsoft .Net technologies, we have all our projects in one Visual Studio solution, and all projects ustilizes .NET framework core 3.0**
+
+Our product consists of two components, the 1) the Main.exe runner 2) the Website. 
+
+- The Main.exe runner is a multi-threading console application that you can run on any Windows 64bit Operating systems of Windows Standard version 10 or later, or Windows Server 2016 or later. Below is a sample output of Main.exe during running time:
+[Main_exe_output_sample.txt](uploads/600725d99bdd4a7f9ea6c7aa16c0580c/Main_exe_output_sample.txt)
+
+- The Web component is an ASP.net core based website, that you can publish to any Windows server 2016 or later, or Azure services. If you want to deploy a website yourself, please let us know. Otherwise please make use of our existing website: [https://discribe-cs319.westus.cloudapp.azure.com/](https://discribe-cs319.westus.cloudapp.azure.com/)
+
+- [Install and Deploy DiScribe](#install-and-deploy-discribe)
+      - [What you will need:](#what-you-will-need-)
+      - [Steps](#steps)
+  * [Scheduler and Main feature Deployment](#scheduler-and-main-feature-deployment)
+      - [First time in Visual Studio Community 2019?](#first-time-in-visual-studio-community-2019-)
+  * [Website Deployment](#website-deployment)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 #### What you will need:
 A bash terminal ex. [Git Bash](https://www.google.com/url?q=https://git-scm.com/downloads&sa=D&source=hangouts&ust=1575318543310000&usg=AFQjCNFhbSULZD7wHOdWmIxkRBApBtG4WA)
 
