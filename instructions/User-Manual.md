@@ -92,22 +92,27 @@ From here you will have two options, start a meeting, and schedule a meeting.
 
 ## II. Registering your Unique Audio Profile.
 
-### 1. After receiving a registration link, 
+### 1. After receiving an audio registration invitation email, 
 you can click the link to navigate to the following page. You will find your email address is already filled in the registration form for you:
+![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
+![1](uploads/5712c2ed1a493c63ea2b4b2fdd62cf4a/1.PNG)
 
+### 2. Click on **Record** button and start reading the text in the text box above the “Record” button. 
+This is to make sure that DiScribe has enough voice data to accurately assign your audio profile, **we need 1 minute of recording to help the voice recognition accuracy**. you will also see a countdown to tell you how long you still need to read:
+![2](uploads/316776f11f6c192144e5b11da318e958/2.PNG)
 
-2. Click on **Record** button and start reading the text in the text box above the “Record” button. This is to make sure that DiScribe has enough voice data to accurately assign your audio profile:
-
-3. Once you are finished reading, click on the **Stop** button, and you will see an audio box gradually loading. Wait until it is fully loaded (it can take some of time). This is where the wav file is converted into a byte array before being retrieved.
+### 3. Once you are finished reading, click on the **Stop** button, and you will see an audio box gradually loading. **Wait until it is fully loaded with audio duration length value>0** (it can take some of time). This is where the wav file is converted into a byte array before being retrieved.
 
 a. Before the audio file is fully loaded:
+![before_getting_numbers](uploads/91a66fdce7deb37200fe86c88419dddc/before_getting_numbers.PNG)
 
 b. After the audio file is fully loaded:
+![after_getting_numbers](uploads/85a62e838fe76feeaab9585bf3a971e3/after_getting_numbers.PNG)
 
-After the voice file has fully loaded, the **Audio Recording Field** will also have some value that you can ignore. At this point the **Audio Recording Field** is read-only, so you won’t be able to change it. 
-There will also be a **Save** link, which you can click to download your voice file.
+After the voice file has fully loaded, you can play back your voice, you can also click on the three dots in vertical on the right of the audio player.
  
-4. Click on the **Register Audio Profile** button to register your audio profile into the DiScribe database:
+### 4. Click on the **Register Audio Profile** button to register your audio profile into the DiScribe database:
+![3](uploads/8f2dead7835f3ce7639a17a16e18d16e/3.PNG)
 
 
 Once you send out the invitation email from outlook, participants will receive the following emails shorly:
