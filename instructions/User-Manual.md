@@ -1,8 +1,7 @@
-# User Manual
+# Userflow for the DiScribe System
+
 In this section, we show how the daily work process is like using DiScribe. 
 These actions can be taken while the Main.exe process is running somewhere. 
-
-## Userflow for the DiScribe System
 
 ## I. Schedule a Meeting
 
@@ -10,20 +9,22 @@ These actions can be taken while the Main.exe process is running somewhere.
 
 ### 1a) Schedule Meeting from our website
 
-1. Go to https://discribe-cs319.westus.cloudapp.azure.com/
+#### 1. Go to https://discribe-cs319.westus.cloudapp.azure.com/
 
 Make sure to confirm that you are willing to enter the website when your browser shows security concerns. (There is a security warning because we are using a self-signed https SSL certificate). 
 
-2. From the site, click on **Schedule a Meeting**, either from the page hyper-link, or from the top right menu. 
+#### 2. From the site, click on **Schedule a Meeting**, 
+either from the page hyper-link, or from the top right menu. 
 This will open a form where you can schedule your meeting in a new tab:
 
 ![user_man_website_nav](uploads/dd0d077fc7850fb8a5aa683501942c3f/user_man_website_nav.PNG)
 
-3. Fill in all required fields for scheduling your meeting, add your meeting participants, and our **DiScribe Bot** so they can join and to record and transcribe your meeting minutes. Then click on create to submit the form:
+#### 3. Fill in all required fields for scheduling your meeting, 
+add your meeting participants, and our **DiScribe Bot** so they can join and to record and transcribe your meeting minutes. Then click on create to submit the form:
 
 ![user_man_website_sched_meeting](uploads/aeaa7e032f034aa924fde4c73ed4bbec/user_man_website_sched_meeting.png)
 
-4. Once the meeting is scheduled, participants will receive the following emails:
+#### 4. Once the meeting is scheduled, participants will receive the following emails:
 - Definitely will receive (Invitation to participate in meeting from WebEx):
 ![5](uploads/0f8d0646ad82cf6a7d1c51886bf446e9/5.PNG)
 ![6](uploads/749336eee91bb4fa7b9deca5dddd021c/6.PNG)
@@ -38,10 +39,11 @@ This will open a form where you can schedule your meeting in a new tab:
 
 ### 1b) Schedule Meeting from Outlook or the WebEx website
 
-1 b).1: **To Schedule meeting from outlook**, you can do what you always do: using the outlook WebEx plugin, **but in addition, make sure to always include our bot email to the receipients list, our bot email address is: levana@workplacefupurists.onmicrosoft.com***
+#### 1 b).1: **To Schedule meeting from outlook**, 
+you can do what you always do: using the outlook WebEx plugin, **but in addition, make sure to always include our bot email to the receipients list, our bot email address is: levana@workplacefupurists.onmicrosoft.com***
 ![outlook_img](uploads/3536a7a58317781f258886b6b341cfa1/outlook_img.png)
 
-Once you send out the invitation email from outlook, participants will receive the following emails shorly:
+#### Once you send out the invitation email from outlook, participants will receive the following emails shorly:
 
 - Definitely will receive (Invitation to participate in meeting from WebEx):
 ![5](uploads/0f8d0646ad82cf6a7d1c51886bf446e9/5.PNG)
@@ -51,14 +53,15 @@ Once you send out the invitation email from outlook, participants will receive t
 ![3](uploads/1e147d93b152864fd257b007615b39e7/3.PNG)
 ![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
 
-1b).2: **To Schedule meeting from WebEx website**,
-1. Head to https://www.webex.com and click the **Sign in** button at the top right of the page. 
+#### 1b).2: **To Schedule meeting from WebEx website**,
+#### 1. Head to https://www.webex.com, 
+and click the **Sign in** button at the top right of the page. 
 
 You will prompted to pick which of Webex services you would like to use. 
 
 ![webex_signin](uploads/50ac99ceb4675bde9272bbbf4f474ed1/webex_signin.png)
 
-2. Select **Webex Meetings**, and sign in. You can use your own WebEx Account or the DiScribe WebEx account: 
+#### 2. Select **Webex Meetings**, and sign in. You can use your own WebEx Account or the DiScribe WebEx account: 
     * Username: kengqiangmk@gmail.com
     * Password: Cs319_APP 
 
@@ -70,14 +73,14 @@ From here you will have two options, start a meeting, and schedule a meeting.
 
 ![webex_start_or_sched_meeting](uploads/9686bea4bbe240a0fefde54fa35848b3/webex_start_or_sched_meeting.PNG)
 
-3. Choose **Schedule a Meeting**, and fill in all required fields. Make sure to include our bot's email in the participants list: 
+#### 3. Choose **Schedule a Meeting**, and fill in all required fields. Make sure to include our bot's email in the participants list: 
     * DiScribe Bot Email: `levana@workplacefupurists.onmicrosoft.com` 
 
 ![webex_sched_meeting](uploads/6f6794cdb851138c445c0d7d97e7e7e0/webex_sched_meeting.png)
 
-4. Press start and you should be all set. 
+#### 4. Press start and you should be all set. 
 
-Once you send out the invitation email from outlook, participants will receive the following emails shorly:
+#### 5. Once you send out the invitation email from outlook, participants will receive the following emails shorly:
 
 - Definitely will receive (Invitation to participate in meeting from WebEx):
 ![5](uploads/0f8d0646ad82cf6a7d1c51886bf446e9/5.PNG)
@@ -87,16 +90,10 @@ Once you send out the invitation email from outlook, participants will receive t
 ![3](uploads/1e147d93b152864fd257b007615b39e7/3.PNG)
 ![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
 
+## II. Registering your Unique Audio Profile.
 
-#### After WebEx Meeting Scheduling
-
-If everything goes smoothly, you should receive one or both of the following emails:
-1.  An invitation from Webex regarding participating the meeting. 
-2.  An invitation to register your voice if you have not created an audio profile in the DiScribe database yet.
-
-### 2) Registering your Unique Audio Profile.
-
-1. After receiving a registration link, you can click the link to navigate to the following page. You will find your email address is already filled in the registration form for you:
+### 1. After receiving a registration link, 
+you can click the link to navigate to the following page. You will find your email address is already filled in the registration form for you:
 
 
 2. Click on **Record** button and start reading the text in the text box above the “Record” button. This is to make sure that DiScribe has enough voice data to accurately assign your audio profile:
