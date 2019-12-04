@@ -12,7 +12,9 @@ These actions can be taken while the Main.exe process is running somewhere.
   * [II. Registering your Unique Audio Profile.](#ii-registering-your-unique-audio-profile)
       - [a. Before the audio file is fully loaded:](#a-before-the-audio-file-is-fully-loaded-)
   * [II. Start and join your meeting.](#ii-start-and-join-your-meeting)
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+<small><i>
+
+<a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## I. Schedule a Meeting
 
