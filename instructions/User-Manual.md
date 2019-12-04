@@ -3,6 +3,8 @@
 In this section, we show how the daily work process is like using DiScribe. 
 These actions can be taken while the Main.exe process is running somewhere. 
 
+[TOC]
+
 ## I. Schedule a Meeting
 
 **Note We provide two options to schedule a meeting 1a), Schedule through DiscribeWeb; 1b) Schedule through Outlook or WebEx website.**
@@ -103,10 +105,10 @@ This is to make sure that DiScribe has enough voice data to accurately assign yo
 
 ### 3. Once you are finished reading, click on the **Stop** button, and you will see an audio box gradually loading. **Wait until it is fully loaded with audio duration length value>0** (it can take some of time). This is where the wav file is converted into a byte array before being retrieved.
 
-a. Before the audio file is fully loaded:
+#### a. Before the audio file is fully loaded:
 ![before_getting_numbers](uploads/91a66fdce7deb37200fe86c88419dddc/before_getting_numbers.PNG)
 
-b. After the audio file is fully loaded:
+#### b. After the audio file is fully loaded:
 ![after_getting_numbers](uploads/85a62e838fe76feeaab9585bf3a971e3/after_getting_numbers.PNG)
 
 After the voice file has fully loaded, you can play back your voice, you can also click on the three dots in vertical on the right of the audio player.
@@ -126,7 +128,19 @@ Once you send out the invitation email from outlook, participants will receive t
 ![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
 
 
-### 3) Start and join your meeting.
+## II. Start and join your meeting.
+
+**When meeting is about to start, depends on how you scheduled the meeting originally, you can stat the meeting differently."
+PLEASE MAKE SURE TO CALL IN SLIGHTLY **BEFORE** THE SCHEDULED MEETING TIME**
+
+### 1) If you schedule through our Discribe website:
+
+You would have received a start link email mentioned above, click on the link and follow the steps, the meeting is started:
+![1](uploads/0bc732f7271f94c46c0923d197c52f46/1.PNG)
+![2](uploads/3d473c9994efdc76e65b75113f6be6d4/2.PNG)
+
+### 1) If you schedule through outlook or WebEx website, 
+you will need to login into WebEx using our test account mentioned above, to start a meeting first:
 
 Open and start your WebEx meeting before the scheduled meeting time. The DiScribe Bot will join punctually right at the start of the scheduled meeting, so if the meeting has not been started by the scheduled time, it will miss its window to join.
 
