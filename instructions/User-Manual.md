@@ -3,7 +3,10 @@
 In this section, we show how the daily work process is like using DiScribe. 
 These actions can be taken while the Main.exe process is running somewhere. 
 
-[TOC]
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+## Headers
 
 ## I. Schedule a Meeting
 
