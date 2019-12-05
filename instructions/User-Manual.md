@@ -3,6 +3,8 @@
 In this section, we show how the daily work process is like using DiScribe. 
 These actions can be taken while the Main.exe process is running somewhere. 
 
+**Note the main browser we tested with is Chrome. So we recommend that you test on Chrome as well.**
+
 - [Userflow for the DiScribe System](#userflow-for-the-discribe-system)
   * [I. Schedule a Meeting](#i-schedule-a-meeting)
     + [1a) Schedule Meeting from our website](#1a--schedule-meeting-from-our-website)
