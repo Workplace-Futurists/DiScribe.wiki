@@ -4,7 +4,7 @@ Directly click on the link in the "Voice Registration..." email if Chrome is you
 ![4](uploads/3db51d7c479e071994f602299919d6db/4.PNG)
 
 You will find your email address is already filled in the registration form for you:
-![1](uploads/5712c2ed1a493c63ea2b4b2fdd62cf4a/1.PNG)
+![image](uploads/76ff6adae422aefa22d67522de2e1ca8/image.png)
 
 ### Step2. Start Recording
 Click on **Record** button and start reading the text in the text box above the “Record” button. 
