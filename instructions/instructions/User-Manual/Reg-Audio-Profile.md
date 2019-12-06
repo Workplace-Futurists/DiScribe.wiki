@@ -13,9 +13,10 @@ This is to make sure that DiScribe has enough voice data to accurately assign yo
 
 ### Step3. End Recording
 Once you are finished reading, click on the **Stop** button, and you will see an audio box gradually loading. **Wait until it is fully loaded with audio duration length value>0** (it can take some of time). This is where the wav file is converted into a byte array before being retrieved.
+Below shows differences before and after audio file is fully loaded. Please do not proceed to Step4. before audio file is fully loaded. 
 
 #### a. Before the audio file is fully loaded:
-![before_getting_numbers](uploads/91a66fdce7deb37200fe86c88419dddc/before_getting_numbers.PNG)
+![image](uploads/d085b89f795df47215259c98217f607f/image.png)
 
 #### b. After the audio file is fully loaded:
 ![after_getting_numbers](uploads/85a62e838fe76feeaab9585bf3a971e3/after_getting_numbers.PNG)
