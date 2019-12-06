@@ -9,6 +9,9 @@ You will find your email address is already filled in the registration form for 
 ### Step2. Start Recording
 Click on **Record** button and start reading the text in the text box above the “Record” button. 
 This is to make sure that DiScribe has enough voice data to accurately assign your audio profile, **we need 1 minute of recording to help the voice recognition accuracy**. you will also see a countdown to tell you how long you still need to read:
+
+**Note** browser may prompt you whether to allow audio, please click on "Allow". 
+
 ![2](uploads/316776f11f6c192144e5b11da318e958/2.PNG)
 
 ### Step3. End Recording
@@ -26,3 +29,6 @@ After the voice file has fully loaded, you can play back your voice, you can als
 ### 4. Register Your Recording
 Click on the **Register Audio Profile** button to register your audio profile into the DiScribe database:
 ![3](uploads/8f2dead7835f3ce7639a17a16e18d16e/3.PNG)
+
+**Please wait until you see page reloads with a successful message before you leave the page**
+![image](uploads/55f24a0c40a884b15153d1e0fda89d8f/image.png)
