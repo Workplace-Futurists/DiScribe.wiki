@@ -2,7 +2,7 @@
 
 ## Component 1: Schedule a Meeting
 
-### Step1. Go to https://discribe-cs319.westus.cloudapp.azure.com/
+### Step1. On Chrome browser(you can try other browsers too, but we mainly tested on Chrome), Go to https://discribe-cs319.westus.cloudapp.azure.com/
 
 ### Step2. Path through the browser security warning.
 Note audio recording on website required https certificate, we use a self-signed https certificate, so you will see the following warning or similar when you first load the website, please still proceed to the site:
@@ -27,3 +27,8 @@ The "Voice Registration..." only will show up if your email and corresponding au
 
 The "Link to Start Your meeting...": when it is time to start meeting, one of the participants will need to use this email to start a meeting. 
 ![image](uploads/38d2bb1d07665ee6d3606abb14655a20/image.png)
+
+## Component 2: Register Audio Profile
+
+### Step1. Click on the link in the "Voice Registration..." email if Chrome is your default browser, or copy and paste the url to Chrome if Chrome is not your default browser. 
+
