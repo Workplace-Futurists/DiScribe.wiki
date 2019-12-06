@@ -19,7 +19,7 @@ Below shows differences before and after audio file is fully loaded. Please do n
 ![image](uploads/d085b89f795df47215259c98217f607f/image.png)
 
 #### b. After the audio file is fully loaded:
-![after_getting_numbers](uploads/85a62e838fe76feeaab9585bf3a971e3/after_getting_numbers.PNG)
+![image](uploads/32db7b744f4f1bff6e237784922a8284/image.png)
 
 After the voice file has fully loaded, you can play back your voice, you can also click on the three dots in vertical on the right of the audio player.
 
