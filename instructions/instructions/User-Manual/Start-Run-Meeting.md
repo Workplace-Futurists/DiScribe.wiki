@@ -8,5 +8,9 @@ Email:
 URL to click:
 ![image](uploads/9d6160e4973d61d6e4f28ac670a4b35d/image.png)
 
+### Step2. Follow WebEx Steps to Start Meeting. 
 WebEx will go through a series of steps, and will help you install WebEx client if you don't have it installed it. Eventually, you get to the meeting start page, click on the "Start Meeting" button:
 ![image](uploads/0b1482ddfde7c28d7359571e13c833cb/image.png)
+
+Then you can see a Meeting room is loaded. Click on the little human icon to show "Participants" list, this is where you see the bot will call in. 
+![image](uploads/47396341b0046a1f43b28429be7b267a/image.png)
