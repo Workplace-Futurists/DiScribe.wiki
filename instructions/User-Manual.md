@@ -18,14 +18,14 @@ We also provide you with a "start link" email, this way participants do not need
 ## Component 2. Register Audio Profile
 Please click on this link for details: 
 
-[Register Audio Profile](./instructions/User Manual/Reg-Audio-Profile)
+### [Register Audio Profile](./instructions/User Manual/Reg-Audio-Profile)
 
 ## Component 3. Start and run a Meeting
 Please click on this link for details: 
 
-[Start and Run a Meeting](./instructions/User Manual/Start-Run-Meeting)
+### [Start and Run a Meeting](./instructions/User Manual/Start-Run-Meeting)
 
 ## Component 4. Finish a Meeting and Receiving Minutes
 Please click on this link for details: 
 
-[Finish a Meeting and Receiving Minutes](./instructions/User Manual/Finish-Meeting)
+### [Finish a Meeting and Receiving Minutes](./instructions/User Manual/Finish-Meeting)
