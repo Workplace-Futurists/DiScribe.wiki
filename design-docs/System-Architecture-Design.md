@@ -1,1 +1,1 @@
-![System_Architecture_Design](uploads/605729c3fd199cfe3a3806144df1edb7/System_Architecture_Design.png)
+![System_Architecture_Design]![System_Architecture_Design](uploads/a7e00608ea090a54956b934df9a99aac/System_Architecture_Design.png)
