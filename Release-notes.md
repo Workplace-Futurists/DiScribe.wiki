@@ -19,7 +19,7 @@ Initial Release.
 ### Update December 2, 2019
 
 - Create Webex meeting from outlook. 
-- Schedule from within outlook.
+- Now supporting Schedule from within outlook.
 - Improved features on audio profile registration page (Timer countdown, lock button etc.).   
 
 ### Website location:
@@ -31,5 +31,5 @@ Initial Release.
 - Complete the implementation for Meeting archive database. 
 - Provide option for Voice recognition via Google API (User can choose google or Azure).
 - Deploy application to Azure WebJobs.
-- Extend the current mechanism of scheduling meeting through WebEx plugin to allowing outlook WEbEx meeting scheduling without need of the WebEx plugin. 
+- Extend the current mechanism of scheduling meeting through outlook WebEx plugin to allowing outlook WEbEx meeting scheduling without need of the WebEx plugin. 
 - If time permits: automated test, automated deployment. 
