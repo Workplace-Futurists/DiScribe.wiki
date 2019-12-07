@@ -18,7 +18,7 @@ Initial Release.
 
 ### Update December 2, 2019
 
-- Create Webex meeting from outlook. 
+- Start meeting no longer need original host to login. More automation inplace now. 
 - Now supporting Schedule from within outlook.
 - Improved features on audio profile registration page (Timer countdown, lock button etc.).   
 
