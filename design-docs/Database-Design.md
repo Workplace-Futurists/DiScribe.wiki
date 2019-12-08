@@ -1,6 +1,8 @@
 ## Entity design
 [DiScribeDB_EERD.pdf](uploads/75e569120b733f30e734b0558a7709b4/DiScribeDB_EERD.pdf)
 
+![image](uploads/64a8dc3974494bd3ca5e7d00d76df52e/image.png)
+
 ## Stored procedures 
 * `dbo.stpCreateUser(@FirstName, @LastName, @Email, @ProfileGUID, @AudioSample, @TimeStamp, @Password, out @RowID)`   Creates the user record with the user's audio sample and returns record PK.
    * `@FirstName: nvarchar(50)`- The user's first name
