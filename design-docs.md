@@ -10,9 +10,9 @@
 [Database Design](../design-docs/Database Design)
 
 ## Dialer Design - [Levana and Ismail]
-[Dialer Controller](../design-docs/Dialer Controller)
+[Dialer Controller](../design-docs/Dialer#dialercontroller)
 
-[Recording Controller](../design-docs/Recording Controller)
+[Recording Controller](../design-docs/Dialer#recordingcontroller)
 
 ## Transcriber Design - [Kay]
 [Kay to fill in - either as an attached doc or another wiki page]
@@ -21,11 +21,11 @@
 [Oloff to fill in - either as an attached doc or another wiki page]
 
 ## Emailing and Meeting Logistics Tools - [Kevin]
-[Email Sender](../design-docs/Email Sender)
+[Email Sender](../design-docs/MeetingManager#emailsender)
 
-[Meeting Controller](../design-docs/Meeting Controller)
+[Meeting Controller](../design-docs/MeetingManager#meetingcontroller)
 
-[XMLHelper](../design-docs/XMLHelper)
+[XMLHelper](../design-docs/MeetingManager#xmlhelper)
 
 ## Scheduling Design - [Oloff]
 [Oloff to fill in - either as an attached doc or another wiki page]
