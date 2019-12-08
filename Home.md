@@ -14,3 +14,4 @@ Welcome to the Wiki Site of ***Discribe*** - a Product of team ***Workplace Futu
 
 ### [Project Management Documents](./Project-Management-Documents)
 
+### [Difficulties Encountered, Experience Gained, Lessons Gained](./experience-lesson)
