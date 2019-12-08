@@ -14,12 +14,15 @@
    * `@Password: nvarchar(100)`- (optional) Password for this user
    * `@RowID: INT`- The PK of the record that was created.
 
+
 * `dbo.stpDeleteUser(@email, out @result)`   Deletes the associated record for this email address and outputs BIT 1 (equivalent to true) if the record exists, else returns 0 (equivalent to false).
    * `@email : nvarchar(254)`- The user's email address
    * `@result: BIT`- Result of the delete operation
 
+
 * `dbo.stpLoadUser(@email)`   Loads the user record with the associated email, if such a record exists, else outputs an empty result
    * `@email: nvarchar(254)`- The user's email address
+
 
 * `dbo.stpUpdateUserByEmail(@LookupEmail, @FirstName, @LastName, @Email, @ProfileGUID, @AudioSample, @TimeStamp, @Password, out @RowID)`    Updates the user record associated with the lookupEmail in @LookupEmail and outputs the PK, else outputs -1
    * `@LookupEmail: nvarchar(254)`- The user's email
