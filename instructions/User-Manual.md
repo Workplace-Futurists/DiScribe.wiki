@@ -29,3 +29,5 @@ Please click on this link for details:
 Please click on this link for details: 
 
 ### [Finish a Meeting and Receiving Minutes](./instructions/User Manual/Finish-Meeting)
+
+## Step 5. (Upcoming: ) Search and Review Past Meeting Minutes on DiscribeWebMVC
