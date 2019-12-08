@@ -1,3 +1,4 @@
+<a name="emailsender"></a>
 ## `DiScribe.MeetingManager.EmailSender` 
 **Enables the bot to send the email to attendees of the meeting**
 
@@ -39,6 +40,7 @@
 *  `FromStringListToEmailAddressList(emails: List<string>)` converts list of email addresses in string format to List<Addresses>
 
 &nbsp;
+<a name="meetingcontroller"></a>
 ## `DiScribe.MeetingManager.MeetingController` 
 **Class enables functionalities related to the meeting and building up environments before the meeting e.g. registering voices**
 
