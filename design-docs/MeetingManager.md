@@ -39,7 +39,9 @@
 
 *  `FromStringListToEmailAddressList(emails: List<string>)` converts list of email addresses in string format to List<Addresses>
 
+
 &nbsp;
+
 <a name="meetingcontroller"></a>
 ## `DiScribe.MeetingManager.MeetingController` 
 **Class enables functionalities related to the meeting and building up environments before the meeting e.g. registering voices**
@@ -68,4 +70,32 @@
 
 *  `RetrieveNames(myXML: string)` retrieves list of names of the attendees of the meeting from the response XML from WebEx API
 
+&nbsp;
+<a name="xmlhelper"></a>
+## `DiScribe.MeetingManager.XMLHelper` 
 
+**Class helps to create XML string to send XML post request to WebEx API and to retrieve attributes from response XML**
+
+*  `GenerateMeetingXML( meetingSubject: string,  names, List<string> emails: List<string>, startDate: string , duration: string)` generates XML string needed to create meeting
+
+
+*  `GenerateAttendeeElement(names: List<string>, emails: List<string>)` generates multiple attendee XML string used to create meeting
+    * For each of the person's name and corresponding email, create an attendee attribute of the XML string
+
+
+*  `GenerateAttendeeSingleElement(name: string, email: string)` generates single attendee XML string used to create meeting
+
+
+*  `GenerateXML(accessCode:string)` generates XML string that will be used to retrieve attendee list of the meeting given the access code to the meeting
+
+
+*  `GenerateInfoXML(accessCode: string)` generates XML string that will be used to retrieve meeting information such as startDate and time zone
+
+
+*  `RetrieveStartDate(myXML: string )` parses the response XML from WebEx API and retrieve the start date of the meeting
+
+
+*  `RetrieveTimeZone(myXML: string)` parses the response XML from WebEx API and retrieve the time zone used for the start date of the meeting
+
+
+*  `RetrieveAccessCode(myXML:string)` parses the response XML from WebEx API and retrieve the accessCode of the meeting upon the creation of the meeting
