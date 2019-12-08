@@ -1,43 +1,69 @@
 ## `DiScribe.MeetingManager.EmailSender` 
 **Enables the bot to send the email to attendees of the meeting**
 
-
-*  `OFFICIAL_EMAIL` is an email address of the bot that will send the Voice Registration and Meeting Minute emails 
+*  `OFFICIAL_EMAIL` in appsettings is an email address of the bot that will send the Voice Registration and Meeting Minute emails 
     *  `EmailAddress` should be in the following format (`email address`, `name`) 
     *  e.g. ("workplace-futurists@hotmail.com", "BOT Workplace Futurists")
 
-
+&nbsp;
 *  `sendGridClient` is a client that uses SendGrid API
     * Must be initialized to send email via SendGrid using `Initialize( ) `
 
-
+&nbsp;
 *  `LoadAppSettings( )` loads appsettings.json to retrieve credentials needed
     * e.g. `SENDGRID_API_KEY`  
 
-
+&nbsp;
 *  `Initialize( )` initializes the SendGrid client
 
 
-*  `SendEmail(EmailAddress recipient, string subject, string htmlContent, FileInfo file = null)` sends an email to single recipient
+*  `SendEmail(recipient: EmailAddress, subject: string, htmlContent: string , file: FileInfo = null)` sends an email to single recipient
 
 
-*  `SendEmail(List<EmailAddress> recipient, string subject, string htmlContent, FileInfo file = null)` sends an email to multiple recipient
+*  `SendEmail(recipient: List<EmailAddress>, subject: string, htmlContent: string, file:FileInfo  = null)` sends an email to multiple recipient
 
 
-*  `SendMinutes(List<EmailAddress> recipients, FileInfo file, string meeting_info = "your recent meeting")` sends Meeting Minutes to multiple recipients
+*  `SendMinutes(recipients: List<EmailAddress>, file: FileInfo,  meeting_info:string = "your recent meeting")` sends Meeting Minutes to multiple recipients
 
 
-*  `SendEmailForVoiceRegistration(List<EmailAddress> emails)` sends the voice registration email with the link to the registration URL to all recipients
+*  `SendEmailForVoiceRegistration(emails: List<EmailAddress>)` sends the voice registration email with the link to the registration URL to all recipients
 
 
-*  `SendEmailHelper(EmailAddress from, List<EmailAddress> recipients,
-            string subject, string htmlContent, FileInfo file)` sends email in the desired structure with file attached if any exists
+*  `SendEmailHelper(from: EmailAddress, recipients: List<EmailAddress>,
+            subject: string, htmlContent: string , file: FileInfo)` sends email in the desired structure with file attached if any exists
 
 
-*  `FromEmailAddressListToStringList(List<EmailAddress> emails)` converts list of EmailAddresses into List<string> format
+*  `FromEmailAddressListToStringList(emails: List<EmailAddress>)` converts list of EmailAddresses into List<string> format
 
 
-*  `FromStringListToEmailAddressList(List<string> emails)` converts list of email addresses in string format to List<Addresses>
+*  `FromStringListToEmailAddressList(emails: List<string>)` converts list of email addresses in string format to List<Addresses>
 
+&nbsp;
+## `DiScribe.MeetingManager.MeetingController` 
+**Class enables functionalities related to the meeting and building up environments before the meeting e.g. registering voices**
+
+&nbsp;
+*  `CreateWebExMeeting(meetingSubject: string, names: List<string> , emails: List<string>, startDate: string, duration: string)` generates WebEx meeting by sending XML post request to WebEx API
+    * Able to set the start time and date of the meeting along with the duration
+    * Add all given list of attendees to the meeting
+    * Send invitation email to every attendees upon creation of the meeting
+
+&nbsp;
+*  `SendEmailsToAnyUnregisteredUsers(attendees: List<EmailAddress> )` send voice registration email to attendees of the meeting if they are not yet registered in the system using SendGrid
+
+&nbsp;
+*  `GetMeetingInfo(accessCode: string)` retrieve the meeting information (start date and time zone) by sending XML post request to WebEx API
+    * `startDate` is in the form DD/MM/YYYY Hour/Minute/Second
+    * `timeZone` indicates which time zone the startDate is written in
+
+&nbsp;
+*  `GetEmails(myXML: string)` retrieves list of email addresses and list of names of the attendees of the meeting from the response XML from WebEx API and return list of EmailAddress in the format SendGrid uses
+    *  `EmailAddress` should be in the form `email address, name`
+
+
+&nbsp;
+*  `RetrieveEmails(myXML: string)` retrieves list of email addresses of the attendees of the meeting from the response XML from WebEx API
+
+*  `RetrieveNames(myXML: string)` retrieves list of names of the attendees of the meeting from the response XML from WebEx API
 
 
