@@ -1,4 +1,5 @@
-**`Email Sender` enables the bot to send the email to attendees of the meeting**
+## `DiScribe.MeetingManager.EmailSender` 
+**Enables the bot to send the email to attendees of the meeting**
 
 
 *  `OFFICIAL_EMAIL` is an email address of the bot that will send the Voice Registration and Meeting Minute emails 
