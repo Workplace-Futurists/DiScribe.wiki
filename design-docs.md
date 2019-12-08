@@ -1,13 +1,13 @@
 # Technical Design Documents
 
-## Software Components Design - [Oloff]
+## Software Components Design
 [System Architecture Design](../design-docs/System Architecture Design)
 
 ## Website structure design - [Kay]
 [Kay to fill in - either as an attached doc or another wiki page]
 
-## Database Design - [Oloff and Kay]
-[Oloff and Kay to fill in - either as an attached doc or another wiki page]
+## Database Design 
+[Database EERD](../design-docs/Database EERD)
 
 ## Dialer Design - [Levana and Ismail]
 [Dialer Controller](../design-docs/Dialer Controller)
@@ -27,7 +27,7 @@
 
 [XMLHelper](../design-docs/XMLHelper)
 
-## Audio Format Standardise, Scheduling, Stored Procedure Design - [Oloff]
+## Scheduling Design - [Oloff]
 [Oloff to fill in - either as an attached doc or another wiki page]
 
 ## Code Structure Design - [Jin]
