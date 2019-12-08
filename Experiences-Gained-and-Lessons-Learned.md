@@ -17,6 +17,10 @@ There are many related products in the market, however mostly in the initial tes
 
 **Our approach to Handle:** After evaluating multiple products in the market, we narrowed down to MS Azure or Google API, and we did prototype in both, and eventually decided to use Microsoft as it seemed more mature, with not only API but also SDK provided (since Beta release of the good Google API did not come until midway our semester). We decided to use Google as a fall-back plan, and had been watching the progress of Google API. 
 
+#### **Difficulty 4:** Ensure good audio transcription and recognition qualities. 
+
+**Our approach to Handle:** 
+
 ## Knowledge and Experience Gained
 
 ## Lessons Learned
