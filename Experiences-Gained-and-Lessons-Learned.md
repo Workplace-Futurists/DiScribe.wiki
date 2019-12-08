@@ -12,6 +12,11 @@ The products used in our project: WebEx, Azure AI, Twilio etc all either not acc
 
 **Our approach to Handle:** Identified the list of functionalities needed for the products, identify what type of licenses provide those functionalities, identify if license price acceptable, identify alternative free walk-around for the functionalities, identify if the walk-around is achievable within time and resource constraints. 
 
+#### **Difficulty 3:** Choose the Technology for Transcriber and Voice Recognizer
+There are many related products in the market, however mostly in the initial testing stage, non mature. Even finally narrow down to two choices Windows Azure or Google API, neither of them met our requirements fully(e.g. only support physical microphone, extremely expensive, only support 2 people in a chat or 10 people for detection etc). Google new API actually came out mid-way during the semester(before that transcription and detection quality was bad), Microsoft SDK/API has minimal documentation. Once either Google or Microsoft 
+
+**Our approach to Handle:** After evaluating multiple products in the market, we narrowed down to MS Azure or Google API, and we did prototype in both, and eventually decided to use Microsoft as it seemed more mature, with not only API but also SDK provided (since Beta release of the good Google API did not come until midway our semester). We decided to use Google as a fall-back plan, and had been watching the progress of Google API. 
+
 ## Knowledge and Experience Gained
 
 ## Lessons Learned
