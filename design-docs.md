@@ -7,7 +7,7 @@
 [Kay to fill in - either as an attached doc or another wiki page]
 
 ## Database Design 
-[Database EERD](../design-docs/Database EERD)
+[Database Design](../design-docs/Database Design)
 
 ## Dialer Design - [Levana and Ismail]
 [Dialer Controller](../design-docs/Dialer Controller)
