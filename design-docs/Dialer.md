@@ -1,4 +1,4 @@
-<a name=dialercontroller"></a>
+<a name="dialercontroller"></a>
 ## `DiScribe.Dialer.DialerController`
 
 Enables the bot to dial into a WebEx meeting using the Twilio API by calling the US call-in number supplied in the invitation meetings.
@@ -16,7 +16,7 @@ Enables the bot to dial into a WebEx meeting using the Twilio API by calling the
 
 &nbsp;
 &nbsp;
-<a name=recordingcontroller"></a>
+<a name="recordingcontroller"></a>
 ## `DiScribe.Dialer.RecordingController`
 
 Enables DiScribe to download the Recording Resource using the Twilio API using the supplied recording ID that corresponds to a finished meeting
