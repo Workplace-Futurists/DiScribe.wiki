@@ -2,14 +2,18 @@
 [DiScribeDB_EERD.pdf](uploads/75e569120b733f30e734b0558a7709b4/DiScribeDB_EERD.pdf)
 
 ## Stored procedures 
-* `dbo.stpCreateUser(@FirstName, @LastName, @Email, @ProfileGUID, @AudioSample, @TimeStamp, @Password, out @RowID)`   Creates the user record with the user's audio sample.
-   * `@FirstName: nvarchar(50)`
-   * `@LastName: nvarchar(50)`
-   * `@Email: nvarchar(254)`
-   * `@ProfileGUID: nvarchar(128)`
-   * `@AudioSample: varbinary(max)`
-   * `@TimeStamp: datetime`
-   * `@Password: nvarchar(100)`
-   * `@RowID: INT`
+* `dbo.stpCreateUser(@FirstName, @LastName, @Email, @ProfileGUID, @AudioSample, @TimeStamp, @Password, out @RowID)`   Creates the user record with the user's audio sample and returns record PK.
+   * `@FirstName: nvarchar(50)`- The user's first name
+   * `@LastName: nvarchar(50)`- The user's last name
+   * `@Email: nvarchar(254)`- The user's email address
+   * `@ProfileGUID: nvarchar(128)`- GUID of the associated Azure Speaker Recognition profile        created with API endpoint
+   * `@AudioSample: varbinary(max)`- Audio data of any format, depending on client requirements 
+   * `@TimeStamp: datetime`- (optional) Time and date at which this record was created
+   * `@Password: nvarchar(100)`- (optional) Password for this user
+   * `@RowID: INT`-  
 
-*`dbo.stp`
+* `dbo.stpDeleteUser(@email, out @result)`:   Deletes the associated record for this email address and returns BIT 1 (equivalent to true) if the record exists, else returns 0 (equivalent to false).
+   * `@email : nvarchar(254)`- The user's email address
+   * `@result: BIT`- Result of the delete operation
+
+* ``
