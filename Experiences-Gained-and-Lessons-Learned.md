@@ -5,7 +5,7 @@ Difficulties encountered include but not limited to the following:
 
 #### **Difficulty 1:** No pre-exist public accessible documentation on best practices to automate process with WebEx. 
   
-**Our approach to Handle:** Plan and design by referencing references for similar projects.  
+**Our approach to Handle:** Plan and design by referencing references for similar projects that are not about WebEX specific, but that of topics such as: audio recordings, audio processings, online meetings.  
 
 #### **Difficulty 2:** Products involved in development require licenses. 
 The products used in our project: WebEx, Azure AI, Twilio etc all either not accessible or provide limited functionalities when under free trial. 
