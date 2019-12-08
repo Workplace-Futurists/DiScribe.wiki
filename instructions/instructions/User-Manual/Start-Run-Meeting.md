@@ -14,3 +14,8 @@ WebEx will go through a series of steps, and will help you install WebEx client 
 
 Then you can see a Meeting room is loaded. Click on the little human icon to show "Participants" list, this is where you see the bot will call in. 
 ![image](uploads/47396341b0046a1f43b28429be7b267a/image.png)
+
+Once the bot calls in, you will see it show up:
+![image](uploads/d3ec892e2fb6f83af2c50d40a3f1c35c/image.png)
+
+From this point on, the bot is recording the meeting. 
