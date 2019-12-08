@@ -3,13 +3,13 @@ Since this is a proof-of-concept project, it has been quite challenging in all a
 
 Difficulties encountered include but not limited to the following:
 
-##### **Difficulty 1:** No pre-exist public accessible documentation on best practices to automate process with WebEx. 
+#### **Difficulty 1:** No pre-exist public accessible documentation on best practices to automate process with WebEx. 
   
 **Our approach to Handle:** Plan and design by referencing references for similar projects.  
 
-##### **Difficulty 2:** Products involved in development
-  
-**Our approach to Handle:** Plan and design by referencing references for similar projects. 
+#### **Difficulty 2:** Products involved in development require licenses. 
+The products used in our project: WebEx, Azure AI, Twilio etc all either not accessible or provide limited functionalities when under free trial. 
+**Our approach to Handle:** Identified the list of functionalities needed for the products, identify what type of licenses provide those functionalities, identify if license price acceptable, identify alternative free walk-around for the functionalities, identify if the walk-around achievable within time and resource constraints. 
 
 ## Knowledge and Experience Gained
 
