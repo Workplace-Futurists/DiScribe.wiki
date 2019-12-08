@@ -9,6 +9,7 @@ Difficulties encountered include but not limited to the following:
 
 #### **Difficulty 2:** Products involved in development require licenses. 
 The products used in our project: WebEx, Azure AI, Twilio etc all either not accessible or provide limited functionalities when under free trial. 
+
 **Our approach to Handle:** Identified the list of functionalities needed for the products, identify what type of licenses provide those functionalities, identify if license price acceptable, identify alternative free walk-around for the functionalities, identify if the walk-around achievable within time and resource constraints. 
 
 ## Knowledge and Experience Gained
