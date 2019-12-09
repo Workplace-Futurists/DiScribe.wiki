@@ -1,3 +1,9 @@
+For Transcriber implementation, we made use of the Azure Cognitive Services .Net SDK. 
+The reason why we chose this, was because 
+- It was a recommendation by HSBC. 
+- It has language specific SDKs instead of APIs. This makes calling the methods more native to whichever language we would use. 
+- At the time of initializing this project, we compared multiple Intelligent API products and narrowed down to Azure narrowed down to Azure Cognitive Services and Google Speech to Text API, we found Azure Cognitive Services is more mature supports more 
+
 <a name = "speechtranscriber"> </a>
 ## `DiScribe.Transcriber.SpeechTranscriber`
 
