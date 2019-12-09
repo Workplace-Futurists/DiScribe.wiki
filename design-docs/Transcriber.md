@@ -1,8 +1,12 @@
 For Transcriber implementation, we made use of the Azure Cognitive Services .Net SDK. 
-The reason why we chose this, was because 
+#### Reason to Choose Azure Cognitive Services ####
 - It was a recommendation by HSBC. 
 - It has language specific SDKs instead of APIs. This makes calling the methods more native to whichever language we would use. 
-- At the time of initializing this project, we compared multiple Intelligent API products and narrowed down to Azure narrowed down to Azure Cognitive Services and Google Speech to Text API, we found Azure Cognitive Services is more mature supports more 
+- At the time of initializing this project, we compared multiple Intelligent API products and narrowed down to Azure narrowed down to Azure Cognitive Services and Google Speech to Text API, we found Azure Cognitive Services is more mature and more supported functionalities than Google Speech to Text API. And based on our selection, we also picked C# as our implementation language to be better supported by Microsoft. 
+Mid-way during the project Google API came out with a beta release of a revamped library, but we continued with Azure because we decided only when Azure did not work out would we switch to Google. And Azure did work out fine. 
+
+#### Method used in Transcription ####
+From the Azure Cognitive Services, for audio transcribing, we tested 
 
 <a name = "speechtranscriber"> </a>
 ## `DiScribe.Transcriber.SpeechTranscriber`
