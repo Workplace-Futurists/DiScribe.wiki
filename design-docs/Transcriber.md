@@ -3,8 +3,9 @@
 
 
 
-
-
+&nbsp;
+&nbsp;
+&nbsp;
 
 
 
@@ -12,7 +13,7 @@
 <a name = "recognizer"></a>
 ## `DiScribe.Transcriber.Recognizer`
 
-** Provides speaker recognition functionality via the Azure Speaker Recognition API for up to 10 speakers that are known to this instance. **
+**Provides speaker recognition functionality via the Azure Speaker Recognition API for up to 10 speakers that are known to this instance.**
 
 * `Recognizer(controller: TranscribeController)`   Creates a new instance of Recognizer using the specified TranscribeController 
      * controller- Provide access to `DiScribe.DatabaseManager.Data.User` objects which represent potential users to recognize
