@@ -6,19 +6,23 @@
 ## Website structure design - [Kay]
 [Kay to fill in - either as an attached doc or another wiki page]
 
-## Database Design - [Oloff]
+## Database - [Oloff]
 [Database Design](../design-docs/Database Design)
+[Database abstraction (DatabaseManager)](../design-docs/DatabaseManager)
 
 ## Dialer Design - [Levana and Ismail]
-[Dialer Controller](../design-docs/Dialer#dialercontroller)
+[DialerController](../design-docs/Dialer#dialercontroller)
 
-[Recording Controller](../design-docs/Dialer#recordingcontroller)
+[RecordingController](../design-docs/Dialer#recordingcontroller)
 
 ## Transcriber Design - [Kay]
-[Transcriber](../design-docs/Transcriber)
+[SpeechTranscriber](../design-docs/Transcriber/#speechtranscriber)
 
 ## Voice Recognizer Design - [Oloff]
-[Oloff to fill in - either as an attached doc or another wiki page]
+[Recognizer](../design-docs/Transcriber#recognizer)
+
+## Audio Segmentation and Format Control
+[AudioHandling](../design-docs/AudioHandling)
 
 ## Emailing and Meeting Logistics Tools - [Kevin]
 [Email Sender](../design-docs/MeetingManager#emailsender)
