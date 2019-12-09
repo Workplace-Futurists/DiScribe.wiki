@@ -15,7 +15,7 @@
 [Recording Controller](../design-docs/Dialer#recordingcontroller)
 
 ## Transcriber Design - [Kay]
-[Kay to fill in - either as an attached doc or another wiki page]
+[Transcriber](../design-docs/Transcriber)
 
 ## Voice Recognizer Design - [Oloff]
 [Oloff to fill in - either as an attached doc or another wiki page]
