@@ -21,6 +21,21 @@ There are many related products in the market, however mostly in the initial tes
 
 **Our approach to Handle:** 
 
+#### **Difficulty 5:** Difficulty in doing end to end testing because many entities involved
+Not only have to check website, but also have to call, not only have to check both website and Main.exe, but also need to make sure they are running together well and and need to make sure good timing. 
+
+**Our approach to Handle:** 
+
 ## Knowledge and Experience Gained
 
+- Difference between different Operating systems.
+- Different approaches and algorithms of audio process transcribing and voice recognition. 
+- Different APIs, permissions, restrictions, protocols, policies. 
+- Research skill, team collaboration and work allocation. 
+- Integrate and synchronize multiple components. 
+- Long term multi-threaded scheduling so as to keep the application running. 
+
 ## Lessons Learned
+
+- Keep Operating System in mind when doing testing and debugging. 
+- Try to achieve simplest implementation first. We used quite some time to implement scheduling and schedule management through developing automatic Windows Task Scheduler items for the purpose of optimization but that was not necessary. (We did it also partially because remembering Branden suggesting something like to use a cron job, but windows does not have cron job, so we used Windows task scheduler, there might be some miscommunication, as this  what Branden really said passed through multiple people and might not be remembered accurately. 
