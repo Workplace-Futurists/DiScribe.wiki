@@ -6,7 +6,7 @@ For Transcriber implementation, we made use of the Azure Cognitive Services .Net
 Mid-way during the project Google API came out with a beta release of a revamped library, but we continued with Azure because we decided only when Azure did not work out would we switch to Google. And Azure did work out fine. 
 
 #### Method used in Transcription ####
-From the Azure Cognitive Services, for audio transcribing, we tested 
+From the Azure Cognitive Services, for audio transcribing, we tested both mechanisms that Azure SDK provided pull stream and push stream, and we found that pull stream gives more accurate transcription. 
 
 <a name = "speechtranscriber"> </a>
 ## `DiScribe.Transcriber.SpeechTranscriber`
