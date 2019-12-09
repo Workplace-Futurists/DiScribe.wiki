@@ -8,6 +8,9 @@ Mid-way during the project Google API came out with a beta release of a revamped
 #### Method used in Transcription ####
 From the Azure Cognitive Services, for audio transcribing, we tested both mechanisms that Azure SDK provided pull stream and push stream, and we found that pull stream gives more accurate transcription. 
 
+
+#### Detailed Method Readme ####
+
 <a name = "speechtranscriber"> </a>
 ## `DiScribe.Transcriber.SpeechTranscriber`
 
