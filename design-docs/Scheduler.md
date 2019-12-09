@@ -1,4 +1,4 @@
-## DiScribe.Scheduler.Scheduler
+## DiScribe.Scheduler.SchedulerController
 
 **Provides scheduling functionality in order to run a function for dialing in to a meeting and performing transcription**
 
