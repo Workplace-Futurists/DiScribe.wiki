@@ -1,3 +1,15 @@
+<a name = "speechtranscriber"> </a>
+## `DiScribe.Transcriber.SpeechTranscriber`
+
+
+
+
+
+
+
+
+
+<a name = "recognizer"></a>
 ## `DiScribe.Transcriber.Recognizer`
 
 ** Provides speaker recognition functionality via the Azure Speaker Recognition API for up to 10 speakers that are known to this instance. **
