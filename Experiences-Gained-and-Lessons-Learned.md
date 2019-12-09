@@ -18,13 +18,16 @@ There are many related products in the market, however mostly in the initial tes
 **Our approach to Handle:** After evaluating multiple products in the market, we narrowed down to MS Azure or Google API, and we did prototype in both, and eventually decided to use Microsoft as it seemed more mature, with not only API but also SDK provided (since Beta release of the good Google API did not come until midway our semester). We decided to use Google as a fall-back plan, and had been watching the progress of Google API. 
 
 #### **Difficulty 4:** Ensure good audio transcription and recognition qualities. 
+The transcription and recognition quality depends on many factors, such as API used, algorithm used, data stream format handling, whether the audio profile is long enough, network quality, microphone quality, background noise, and volume of the participants' voice, etc. 
 
 **Our approach to Handle:** 
+For transcribing part, we tried out different mechanisms Microsoft supports: pull or push, and different data format Microsoft supports: Final or Stream or Binary stream, and found Pull stream is most accurate and used it. Then we realized in order to have good enough speaker identification, we need to have long enough audio profile, so on Webstie we made users to record audio of at least 1 minute. We also found the recognition and identification are sensitive to network quality, microphone quality, background noise, and volume of the participants' voice, so we tested mostly under those ideal conditions when there is no noise, when volume big enough, participants close-enough to microphone, and ensure good network connection. 
 
 #### **Difficulty 5:** Difficulty in doing end to end testing because many entities involved
 Not only have to check website, but also have to call, not only have to check both website and Main.exe, but also need to make sure they are running together well and and need to make sure good timing. 
 
 **Our approach to Handle:** 
+Making sure the components are as easy as possible that does not involve too many external entities. Automate deployment process, and detailed installation guide and user manual. 
 
 ## Knowledge and Experience Gained
 
