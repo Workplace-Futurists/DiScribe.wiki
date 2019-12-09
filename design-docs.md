@@ -6,7 +6,7 @@
 ## Website structure design - [Kay]
 [Kay to fill in - either as an attached doc or another wiki page]
 
-## Database Design 
+## Database Design - [Oloff]
 [Database Design](../design-docs/Database Design)
 
 ## Dialer Design - [Levana and Ismail]
@@ -28,7 +28,7 @@
 [XMLHelper](../design-docs/MeetingManager#xmlhelper)
 
 ## Scheduling Design - [Oloff]
-[Oloff to fill in - either as an attached doc or another wiki page]
+[Scheduler](../design-docs/Scheduler)
 
 ## Code Structure Design - [Jin]
 [Jin to fill in - either as an attached doc or another wiki page]
