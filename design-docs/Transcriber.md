@@ -6,7 +6,9 @@ For Transcriber implementation, we made use of the Azure Cognitive Services .Net
 Mid-way during the project Google API came out with a beta release of a revamped library, but we continued with Azure because we decided only when Azure did not work out would we switch to Google. And Azure did work out fine. 
 
 #### Method used in Transcription ####
-From the Azure Cognitive Services, for audio transcribing, we tested both mechanisms that Azure SDK provided pull stream and push stream, and we found that pull stream gives more accurate transcription. 
+From the Azure Cognitive Services, for transcribing, we tried out different mechanisms Microsoft supports: pull or push, and different data format Microsoft supports: Final or Stream or Binary stream, and found Pull stream is most accurate and used it.  
+
+Also, in order for the voice identifier to determine when a new person starts talking, we tracked time offsets in milliseconds at the beginning and end of each text segment detected by the Azure Cognitive Services. 
 
 
 #### Detailed Method Readme ####
