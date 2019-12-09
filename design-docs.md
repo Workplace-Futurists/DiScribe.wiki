@@ -8,6 +8,7 @@
 
 ## Database - [Oloff]
 [Database Design](../design-docs/Database Design)
+
 [Database abstraction (DatabaseManager)](../design-docs/DatabaseManager)
 
 ## Dialer Design - [Levana and Ismail]
