@@ -29,6 +29,10 @@ Not only have to check website, but also have to call, not only have to check bo
 **Our approach to Handle:** 
 Making sure the components are as easy as possible that does not involve too many external entities. Automate deployment process, and detailed installation guide and user manual. 
 
+#### **Difficulty 6:** Deciding the begin and end of stream for speaker identification. 
+
+**Our approach to Handle:** 
+
 ## Knowledge and Experience Gained
 
 - Difference between different Operating systems.
