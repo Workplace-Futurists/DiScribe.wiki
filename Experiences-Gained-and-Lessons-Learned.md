@@ -33,6 +33,10 @@ Making sure the components are as easy as possible that does not involve too man
 
 **Our approach to Handle:** 
 
+#### **Difficulty 7:** Handling audio files of different formats
+
+**Our approach to Handle:** 
+
 ## Knowledge and Experience Gained
 
 - Difference between different Operating systems.
