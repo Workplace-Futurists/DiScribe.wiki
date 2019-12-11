@@ -4,7 +4,7 @@
 [System Architecture Design](../design-docs/System Architecture Design)
 
 ## Website structure design - [Kay]
-[Kay to fill in - either as an attached doc or another wiki page]
+[Website Structure Design](../design-docs/Website Design)
 
 ## Database - [Oloff]
 [Database Design](../design-docs/Database Design)
