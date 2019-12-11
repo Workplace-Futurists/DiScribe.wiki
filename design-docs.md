@@ -34,7 +34,3 @@
 
 ## Scheduling Design - [Oloff]
 [Scheduler](../design-docs/Scheduler)
-
-## Code Structure Design - [Jin]
-[Jin to fill in - either as an attached doc or another wiki page]
-
