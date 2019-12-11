@@ -1,7 +1,13 @@
 # Technical Design Documents
 
+## Technical Highlights
+[Technical Highlights](../design-docs/Technical Highlights)
+
 ## Software Components Design
 [System Architecture Design](../design-docs/System Architecture Design)
+
+## API Selection and Adoption Design
+[API Selection and Adoption Design](../design-docs/API Selection and Adoption Design) 
 
 ## Website structure design - [Kay]
 [Website Structure Design](../design-docs/Website Design)
