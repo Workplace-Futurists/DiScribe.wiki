@@ -15,12 +15,7 @@ Initial Release.
 - Auto email system: auto invitation emails for Webex meeting and voice profile registration, auto summary email with minutes attached. 
 - Meeting database. 
 - Documentations. 
-
-### Update December 2, 2019
-
-- Start meeting no longer need original host to login. More automation inplace now. 
-- Now supporting Schedule from within outlook.
-- Improved features on audio profile registration page (Timer countdown, lock button etc.).   
+- Supporting Schedule from within outlook. 
 
 ### Website location:
 [https://discribe-cs319.westus.cloudapp.azure.com]([https://discribe-cs319.westus.cloudapp.azure.com/)
