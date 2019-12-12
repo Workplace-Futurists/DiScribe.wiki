@@ -37,6 +37,16 @@ Making sure the components are as easy as possible that does not involve too man
 
 **Our approach to Handle:** 
 
+#### **Difficulty 8:** Time Restraints and Project Volume
+
+This was a novel and highly experimental project with very little groundwork for our team to start with, which meant we had a lot of legwork to do right from the start. Our team did extensive work to research APIs on speech identification services, transcription services, voice recording, online meeting hosts, emailing and microsoft services, and server hosting, all in order to filter through the vast consortium that the internet had to offer. In addition, many times we had to read endless documentation on how to apply these APIs, only to learn the limits of what we wanted to achieve with the available tools out there today. Between the research and development of this idea, and the actual implementation of a working application that included all its necessary components (such as multiple authentication processes, backend logic, frontend, integration, and databases) the time constraints of this project felt stifling, to say the least. In addition to the above task, we had to record our journey with multiple documentation deliverables throughout the term, which was a hefty undertaking as well as many of us had no previous experience with creating these documents and thus we had to research this as well before we could conceive such documents. 
+
+In the end, this difficulty was the sheer volume of research and manpower that this project required during the short 3.5 months of the UBC fall term. Not to mention that our group of six also had to allocate our time to an average of 3 other courseloads and other responsibilities that accompany life.
+
+**Our approach to Handle:** To deal with this difficulty we needed extensive organization of our documents and projects (good names, logical folders), and emphasized prioritizing upcoming tasks. We also had a good communication platform to discuss and notify our team on tasks and important announcements regarding our project, that could compartmentalize all the different levels of discussion we needed to have. Most of all, the our biggest factor in handling such a difficulty was grit and sweat and tears.
+
+**Future Recommendations:** To better help students and to promote fairness in the course, I believe it would be better to offer this sort of experimental concept as an optional project with a different grading scheme and criteria. In addition, students should also be informed on our past experiences before deciding if they want to take on the challenge, because though this was a rewarding and enormously interesting endeavor, it also felt that the workload felt disproportionate to some of the other projects available. 
+
 ## Knowledge and Experience Gained
 
 - Difference between different Operating systems.
