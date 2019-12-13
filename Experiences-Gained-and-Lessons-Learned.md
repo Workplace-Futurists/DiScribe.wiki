@@ -75,3 +75,5 @@ In the end, this difficulty was the sheer volume of research and manpower that t
 - Keep operating system in mind when doing testing and debugging and mitigate incompatibility using containerization (e.g. Docker) so that the environment is consistent between developer systems. 
 - Try to achieve simplest implementation (MVP) first. We used quite some time to implement scheduling and schedule management through developing automatic Windows Task Scheduler items for the purpose of optimization but that was not necessary. 
      * (We did it also partially because remembering Branden suggesting something like to use a Linux cron job, but windows does not have cron job, so we used the Windows equivalent: Windows task scheduler.)
+- Ensure that there is sufficient time to test features before a hard deadline; don't add features when there is not enough time for regression testing.
+     
