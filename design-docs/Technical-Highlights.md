@@ -23,7 +23,9 @@ To determine when the user switches when doing speaker identification, we make u
 
 - Robust to different audio formats
 
-We used NAudio .Net library to standard any audio of other formats to what the transcriber requires: mono, 16KHz. 
+We used NAudio .Net library to standardize any audio of other formats to what the transcriber requires: mono, 16KHz, etc. 
 
 ## Website Component
 - passing audio recording from client to server
+
+The audio recording in JavaScript is a data blob, we read the blob asynchronously into a byte array. But depends on the website technology, how the byte array is sent to server is different. For our case, because we are using Microsoft ASP.net technology, it requires byte array to be base-64 encoded when transferred. So we did base-64 encode before sending to server, and base-64 decode on the server after receiving the data. 
