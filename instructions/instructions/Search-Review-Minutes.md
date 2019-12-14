@@ -9,7 +9,9 @@ You will then see an interface for you to search past meetings. Under the search
 
 Note if you don't specify a subject, we will show all subjects. If you don't specify earliest start date, we will set the earliest start date to be 30 days before current day. If you do not specify latest start date, we will set the latest start date to be 30 days after current day.
 
-![image](uploads/74a86c242538334b41bf3f6bcc11be9c/image.png)
+![image](uploads/1594b18e99cc26ba14be42924f49e0e8/image.png)
 
 ## Download Minutes
 
+To download the minutes for a specific meeting, simply click on the "Download" button on the row of the specific meeting. On Chrome, you will see the document downloaded as .txt on the attachment bar on bottom left. 
+![image](uploads/826fc4dad29e3603a11ff8d36fda4f3f/image.png)
