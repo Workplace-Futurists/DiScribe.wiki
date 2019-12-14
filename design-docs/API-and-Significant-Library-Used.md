@@ -15,6 +15,7 @@
   - Azure Speech to Text API/SDK - For converting audio recordings into text contents. 
   - Azure Speaker Recognition API/SDK - For identify the speakers of each text segment.  
 
+
 * NAudio .NET library - For audio standardize audio format, convert audio to stream, slice audio. 
 
 ## Website Component
