@@ -11,3 +11,6 @@ Here, we discuss technologies or methodologies we used and we consider worth men
 - Determine switch of users
 
 - Robust to different audio formats
+
+## Website Component
+- passing audio recording from client to server
