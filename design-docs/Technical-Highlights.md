@@ -23,7 +23,7 @@ To determine when the user switches when doing speaker identification, we make u
 
 - Robust to different audio formats
 
-We used NAudio .Net library to standard any audio 
+We used NAudio .Net library to standard any audio of other formats to what the transcriber requires: mono, 16KHz. 
 
 ## Website Component
 - passing audio recording from client to server
