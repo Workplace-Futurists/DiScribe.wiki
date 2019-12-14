@@ -1,8 +1,7 @@
-**
-On this page, we are only listing significant API and libraries used in this project. Standard libraries such as JSON parser, database connection and parsing libraries are conventional ones so we are not discussing here.
+**On this page, we are only listing significant API and libraries used in this project. Standard libraries such as JSON parser, database connection and parsing libraries are conventional ones so we are not discussing here.
 
-We pick the APIs or libraries below after evaluating and comparing equivalent or similar APIs or libraries, and found the below are the most cost-effective and meet most of our needs. 
-**
+We pick the APIs or libraries below after evaluating and comparing equivalent or similar APIs or libraries, and found the below are the most cost-effective and meet most of our needs. **
+
 
 ## Dialer Component
 
