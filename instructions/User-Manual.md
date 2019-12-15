@@ -13,7 +13,7 @@ We also provide you with a "start link" email, this way participants do not need
 
 ### [Option 2. Schedule from outlook](./instructions/User Manual/Schedule-Option2)
 
-### [Option 3. Schedule from WebEx website](./instructions/User Manual/Schedule-Option3)
+### [Option 3. Schedule from WebEx website - Not Recommended](./instructions/User Manual/Schedule-Option3) 
 
 ## Step 2. Register Audio Profile
 Please click on this link for details: 
