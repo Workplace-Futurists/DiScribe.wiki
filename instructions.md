@@ -18,7 +18,9 @@
 
 ## III. Rules to Keep in Mind
 
-- Background: We use a shared account under the hood to do all the scheduling and dialing in: kengqiangmk@gmail.com
+- **Background**: We use a shared account under the hood to do all the scheduling and dialing in: kengqiangmk@gmail.com. So for each meeting there will be a delegate host, who initialize the schedule of meeting, but the meeting is not setup under his/her account. In face she/he may not even have a WebEx account. 
+
+- **Time zone**: 
 
 - Delegate host must start the meeting beforethe bot can call in the meeting to record.
 If the bot calls in and the meeting not started yet, bot will leave the meeting. 
