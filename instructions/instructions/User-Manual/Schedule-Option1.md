@@ -1,4 +1,4 @@
-# Schedule from our DiscribeWebMVC website
+# Schedule meeting from our DiscribeWebMVC website
 
 ## Step1. On Chrome browser(you can try other browsers too, but we mainly tested on Chrome), Go to https://discribe-cs319.azurewebsites.net/
 
