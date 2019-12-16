@@ -3,6 +3,7 @@
 ## I. Firstly, below is an outline of configuration parameters used by DiScribe:
 
 - The DiScribe Website url: https://discribe-cs319.azurewebsites.net/
+
     - For Registering User Audio Profiles
     - Scheduling Meetings
     - Look up filter search past Meeting Minutes
