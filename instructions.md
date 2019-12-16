@@ -1,13 +1,16 @@
 # Instructions
 
-Firstly, below is an outline of configuration parameters used by DiScribe:
-- The DiScribe Website url: https://discribe-cs319.westus.cloudapp.azure.com/
+## I. Firstly, below is an outline of configuration parameters used by DiScribe:
+
+- The DiScribe Website url: https://discribe-cs319.azurewebsites.net/
     - For Registering User Audio Profiles
     - Scheduling Meetings
+    - Look up filter search past Meeting Minutes
+
 - DiScribe Bot Email address: `levana@workplacefupurists.onmicrosoft.com`
 
-**Please click on one of the 2 links below to see how to 1) Install the Discribe solution 2) Use the Discribe solution.**
+## II. Please click on one of the 2 links below to see how to 1) Install the Discribe solution 2) Use the Discribe solution.
 
-## [Installation and Deployment Guide](./instructions/installation-guide)
+### [Installation and Deployment Guide](./instructions/installation-guide)
 
-## [User Manual](./instructions/User Manual)
+### [User Manual](./instructions/User Manual)
