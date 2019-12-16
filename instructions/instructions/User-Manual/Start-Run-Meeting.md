@@ -16,7 +16,7 @@ Email:
 
 ![image](uploads/ddc0ec63a387bedbfe22e599c24cbec8/image.png)
 
-URL to click:
+URL to copy paste:
 
 ![image](uploads/54a9b9c9bd56692765de05580c0a1e03/image.png)
 
