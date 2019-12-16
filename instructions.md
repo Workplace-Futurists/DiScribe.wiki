@@ -15,3 +15,7 @@
 ### [Installation and Deployment Guide](./instructions/installation-guide)
 
 ### [User Manual](./instructions/User Manual)
+
+## III. Rules to Keep in Mind
+
+- Background: We use a shared account under the hood to do all the scheduling and dialing in: kengqiangmk@gmail.com
