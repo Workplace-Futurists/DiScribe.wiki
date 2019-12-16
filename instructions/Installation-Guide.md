@@ -58,15 +58,6 @@ We went through the installation process with the following settings:
 
 ## Scheduler and Main feature Deployment
 
-#### First time in Visual Studio Community 2019?
-You might be prompted with this screen if it's your first time using Visual Studio 2019 on your PC. Just click the **Not now, maybe later** button to proceed to the IDE:
-
-![visual_studio_start](uploads/87863a522255d5466ec7a09bd19b727d/visual_studio_start.PNG)
-
-Visual Studio will get things ready for you to view all the DiScribe service code.
-
-![visual_studio_prepare_first_use](uploads/de3c68b5647a8c29358fcc22f460a19c/visual_studio_prepare_first_use.PNG)
-
 After VS 2019 loads, you should see something similar to this interface. Notice the **Solutions Explorer** panel on the right hand side which contains all the classes necessary to deploy the DiScribe backend process which will do the bulk of the work for scheduling, calling in, and transcribing:
 
 ![visual_studio_interface](uploads/84b979ce5b13dcab4dc13c8573e07e78/visual_studio_interface.PNG)
