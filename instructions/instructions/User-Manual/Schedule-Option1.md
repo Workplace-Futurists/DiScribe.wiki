@@ -1,9 +1,9 @@
 # Schedule from our DiscribeWebMVC website
 
-### Step1. On Chrome browser(you can try other browsers too, but we mainly tested on Chrome), Go to https://discribe-cs319.westus.cloudapp.azure.com/
+### Step1. On Chrome browser(you can try other browsers too, but we mainly tested on Chrome), Go to https://discribe-cs319.azurewebsites.net/
 
-### Step2. Path through the browser security warning.
-Note audio recording on website required https certificate, we use a self-signed https certificate, so you will see the following warning or similar when you first load the website, please still proceed to the site:
+### Step2. Pass through the browser security warning.
+Note audio recording on website required https certificate, we used to use a self-signed certificate before we switch to our current supscription. In case you see the following warning or similar when you first load the website, please still proceed to the site:
 ![image](uploads/99561b74dd397a36097c35bbad58c77c/image.png)
 
 ### Step3. Click on “Schedule a Meeting”
