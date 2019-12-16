@@ -2,12 +2,16 @@
 
 **This project is based on Microsoft .Net technologies, we have all our projects in one Visual Studio solution, and all projects ustilizes .NET framework core 3.0**
 
+## Background
+
 Our product consists of two components, the 1) the Main.exe runner 2) the Website. 
 
 - The Main.exe runner is a multi-threading console application that you can run on any Windows 64bit Operating systems of Windows Standard version 10 or later, or Windows Server 2016 or later. Below is a sample output of Main.exe during running time:
 [Main_exe_output_sample.txt](uploads/600725d99bdd4a7f9ea6c7aa16c0580c/Main_exe_output_sample.txt)
 
 - The Web component is an ASP.net core based website, that you can publish to any Windows server 2016 or later, or Azure services. If you want to deploy a website yourself, please let us know. Otherwise please make use of our existing website: [https://discribe-cs319.westus.cloudapp.azure.com/](https://discribe-cs319.westus.cloudapp.azure.com/)
+
+## Table of Content
 
 - [Install and Deploy DiScribe](#install-and-deploy-discribe)
       - [What you will need:](#what-you-will-need-)
@@ -69,7 +73,7 @@ Here is what to do, right click on the Main project, and select Publish:
 ![Main](uploads/ac5a27f01ebce08454b527ec85d44013/Main.PNG)
 ![pubdropdown](uploads/3ea52e57e3e394ea2811c7814f86356d/pubdropdown.png)
 
-Change to "Folder Option" (for now, we plan to make it a WebJob Deployment in the near future), browse to where youd like to create the executable publish folder, and click on "Create Profile":
+Change to "Folder Option" (for now, we plan to make it a WebJob Deployment in the near future), browse to where you would like to create the executable publish folder, and click on "Create Profile":
 ![Publish_Main_3](uploads/b9fef75228c91f86363e7b0f722853b1/Publish_Main_3.PNG)
 
 A publish profile shows up, click on "Edit":
@@ -88,21 +92,25 @@ Then leave the Main running (Do not close it or turn it off please!). And you ca
 
 ## Website Deployment
 
-The current already-deployed website can be found at https://discribe-cs319.westus.cloudapp.azure.com/
+The current already-deployed website can be found at https://discribe-cs319.azurewebsites.net/
 
-Since we have made our Main.exe schedule project to reference this webiste that we created, mentioned above, we do not see a point for you to test deploy the website, as our website is likely online 24/7, however i you do really hope to try the publish of the webiste, please:
+Since we have made our Main.exe schedule project to reference this webiste that we created, mentioned above, we do not see a point for you to test deploy the website, as our website is likely online 24/7, however if you do really hope to try the publish of the webiste, please:
  
 - Make sure you have access to a hosting service (we use Azure)
 - If you are deploying to Azure service or Azure virtual machine, please make sure you have an Azure account 
 
 - ***Note if you are deploying to your own hosting service, please let us know, we need to change some Main.exe settings for you to point to the right website***. 
 
+- ***Also note, you will need to registered a https certificate to ensure our Audio registration recording to work***
+
 To Deploy to an Azure environment, provided you have all authorizations and authentications ready, please right click the WebMVC project in our solution, and select "publish". 
 
-***Also note, you will need to registered a https certificate to ensure our Audio registration recording to work***
+Publish to an Azure virtual machine or to Azure App Service both work fine. 
 
 And the publish settings should be as follows:
 
-![Publish_Main_8](uploads/0a0717ce5ed8e7fa8eab7c19cc80dab3/Publish_Main_8.PNG)
+![image](uploads/e2df39b2cbd611f00302fb0c6f858a3e/image.png)
 
-To Be Continued... More Instructions will come...
+Sample connection configuration interface when deploy to Azure App Service as follows:
+
+![image](uploads/7408847ad7d0d71bb75a580cf994c9ba/image.png)
