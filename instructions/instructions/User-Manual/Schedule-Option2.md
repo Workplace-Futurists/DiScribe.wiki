@@ -1,6 +1,11 @@
-In outlook, create an event, make sure to invite the bot: levana@workplacefupurists.onmicrosoft.com, click on "Send"
+# Schedule meeting from Outlook
+
+## Step1. In outlook, create an event, make sure to invite the bot: 
+levana@workplacefupurists.onmicrosoft.com, and click on "Send"
 
 ![image](uploads/d3368969f0d344990c33a75a4dea8744/image.png)
+
+## Step2. Check your inbox
 
 After the event is sent out, shortly, all meeting participants will receive an email from WebEX to join the meeting:
 ![image](uploads/5843cf3cadae8d91bf16fba3b43d88d9/image.png)
