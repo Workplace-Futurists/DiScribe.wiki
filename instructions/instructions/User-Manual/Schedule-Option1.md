@@ -22,7 +22,7 @@ And you should see the website returns a success message:
 ## Step5. Check your inbox
 Now the meeting is scheduled, and shortly participants will receive the following emails: 
 
-All meeting participants will receive an invitation email to join the meeting from WebEx:
+- All meeting participants including the delegate host will receive an invitation email to join the meeting from WebEx:
 
 ![image](uploads/a09b5641bf726c4ab97d1d261f3e4298/image.png)
 
@@ -30,7 +30,7 @@ Email contents look like the following:
 
 ![image](uploads/e4ce947f464279aa7e5269e4644b4695/image.png)
 
-The Delegate host will receive a email with start meeting url. When it is time to start the meeting, delegatge host can copy and paste this url to Chrome, and follow the steps to start the meeting. Delegate host will not need to input any user name or passowrd. (We used to have the url clickable from within the email, now to prevent the email from being blacklisted, we changed the url to plain text, so the delegate host needs to copy and paste this url to browser address bar). 
+- The Delegate host will receive a email with start meeting url. When it is time to start the meeting, delegatge host can copy and paste this url to Chrome, and follow the steps to start the meeting. Delegate host will not need to input any user name or passowrd. (We used to have the url clickable from within the email, now to prevent the email from being blacklisted, we changed the url to plain text, so the delegate host needs to copy and paste this url to browser address bar). 
 
 ![image](uploads/fb37f4bc7e3773a15ca06c427490217d/image.png)
 
@@ -38,7 +38,7 @@ Email contents look like the following:
 
 ![image](uploads/ec8d845a71e34e64e06cdd1c895b2314/image.png)
 
-Anyone who does not have an audio profile registered in our database will receive an invitation to register audio profile. From the email, user will copy the url to Chrome address bar, and load the page to record audio profile. Again: (We used to have the url clickable from within the email, now to prevent the email from being blacklisted, we changed the url to plain text, so the user needs to copy and paste this url to browser address bar). 
+- Anyone who does not have an audio profile registered in our database will receive an invitation to register audio profile. From the email, user will copy the url to Chrome address bar, and load the page to record audio profile. Again: (We used to have the url clickable from within the email, now to prevent the email from being blacklisted, we changed the url to plain text, so the user needs to copy and paste this url to browser address bar). 
 
 ![image](uploads/94e9254de3b3c8f207de755adb8933a6/image.png)
 
