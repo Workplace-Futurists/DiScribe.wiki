@@ -12,9 +12,9 @@
 
 ## II. Please click on one of the 2 links below to see how to 1) Install the Discribe solution 2) Use the Discribe solution.
 
-### [Installation and Deployment Guide](./instructions/installation-guide)
+## [Installation and Deployment Guide](./instructions/installation-guide)
 
-### [User Manual](./instructions/User Manual)
+## [User Manual](./instructions/User Manual)
 
 ## III. Rules to Keep in Mind
 
