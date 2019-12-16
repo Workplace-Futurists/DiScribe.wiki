@@ -19,3 +19,15 @@
 ## III. Rules to Keep in Mind
 
 - Background: We use a shared account under the hood to do all the scheduling and dialing in: kengqiangmk@gmail.com
+
+- Delegate host must start the meeting beforethe bot can call in the meeting to record.
+If the bot calls in and the meeting not started yet, bot will leave the meeting. 
+
+- For emails sent from Discribe bot, please check your spam inbox as well, and set these emails as "not spam". 
+It would help if you add our bot's email address: discribe_sender@outlook.com in your email provider white list. 
+
+- We used to send out emails with clickable urls, 
+But now to prevent email from getting blacklisted, we changed the urls to plain text, so user will need to copy and paste the url to browser address bar. 
+
+- Whenever a browser is needed, we recommend using Chrome. 
+You can potentially use other browsers too, but Chrome is the one we have thoroughly tested with. 
