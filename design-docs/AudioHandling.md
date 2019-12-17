@@ -2,7 +2,6 @@
 
 **Provides audio file splitting for a WAV file and audio format control as required by Azure Cognitive Services APIs**
 
-*`AudioFileSplitter(audioFile: FileInfo)`
 
 
 
