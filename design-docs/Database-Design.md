@@ -49,7 +49,7 @@
    * `@MeetingSubject:nvarchar(500) = null` - Subject of this meeting
    * `@MeetingMinutes:nvarchar(MAX) = null` - Meeting minutes text output
    * `@MeetingFileLocation:nvarchar(500) = null` - File location of meeting minutes output
-   * `@RowID bigint out` - The generated row ID
+   * `@RowID:int out` - The generated row ID
 
 * `dbo.stpUpdateMeeting(@LookupID, @MeetingStartDateTime, @MeetingEndDateTime, @WebExID, @MeetingSubject, @MeetingMinutes, @MeetingFileLocation, @Outcome out)`   Updates an existing Meeting with the specified lookup PK and sets fields to the specified values
    * `@LookupID:bigint` - Lookup key for the record to update
