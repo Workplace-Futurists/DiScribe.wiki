@@ -59,7 +59,7 @@
    * `@MeetingSubject:nvarchar(500) = null` - Subject of this meeting
    * `@MeetingMinutes:nvarchar(MAX) = null` - Meeting minutes text output
    * `@MeetingFileLocation:nvarchar(500) = null` - File location of meeting minutes output
-   * `@Outcome int out` - The result of this operation (> 0 if success, < 0 if fail)
+   * `@Outcome:int out` - The result of this operation (> 0 if success, < 0 if fail)
 
 
  
