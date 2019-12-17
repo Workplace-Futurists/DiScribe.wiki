@@ -50,7 +50,7 @@ Also, in order for the voice identifier to determine when a new person starts ta
 
 
 
-## DiScribe.Transcriber.TranscribeController
+## `DiScribe.Transcriber.TranscribeController`
 
 **Presents an interface to the speaker-recognition based transcription functionality.
   Allows the use of a set of Voiceprints to perform transcription of a meeting audio file.
