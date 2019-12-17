@@ -16,6 +16,6 @@
 6. Midterm Check-in Meeting Minute
 [MidtermMeetingMinutes_WorkplaceFuturists_v2.pdf](uploads/187c47c93d4883135356f824a054ec22/MidtermMeetingMinutes_WorkplaceFuturists_v2.pdf)
 
-7. Test Plan
-[TestPlan_HSBC_WorkplaceFuturists_v21.pdf](uploads/7e25d168a7b77c50f7a9d57c44ea2b0b/TestPlan_HSBC_WorkplaceFuturists_v21.pdf)
+7. Test Plan[TestPlan_HSBC_WorkplaceFuturists_v20.pdf](uploads/8cd3e65eb972a71fdb613b7b87aee671/TestPlan_HSBC_WorkplaceFuturists_v20.pdf)
+
 
