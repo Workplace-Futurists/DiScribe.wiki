@@ -18,3 +18,10 @@
 ## `DiScribe.DatabaseManager.Data.User`
 
 **Represents a Voiceprint associated with a specific user. Contains raw audio data, the time stamp for audio recording, a profile Azure Speaker Recognition GUID, and the associated user row PK.**
+
+&nbsp;
+## `DiScribe.DatabaseManager.Data.Meeting`
+
+**Represents a Webex Meeting. Contains properties for meeting PK in DB, subject,
+   start time, end time, meeting minutes output, meeting minutes file location,
+   and the associated webex ID.**
