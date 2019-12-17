@@ -38,3 +38,28 @@
    * `@TimeStamp: datetime`- (optional) Time and date at which this record was updated
    * `@Password: nvarchar(100)`- (optional) Password for this user
    * `@RowID: INT`- The PK of the record that was updated.
+
+&nbsp;
+
+* `dbo.stpCreateMeeting(@AttendeesStr, @MeetingStartDateTime, @MeetingEndDateTime, @WebExID, @MeetingSubject, @MeetingMinutes, @MeetingFileLocation, @RowID out)`     Creates a record for a Webex meeting. Outputs the generated row PKid. Associates the generated record with all User records for users that attend this meeting. 
+   * `@AttendeesStr:nvarchar(MAX)` - Comma delimited string of user IDs for users involved in this meeting
+   * `@MeetingStart:DateTime = null` - The and and time which meeting starts
+   * `@MeetingEndDateTime:datetime = null` - The date and time meeting ends
+   * `@WebExID:nvarchar(100) = null` - The webex ID (access code) for this meeting
+   * `@MeetingSubject:nvarchar(500) = null` - Subject of this meeting
+   * `@MeetingMinutes:nvarchar(MAX) = null` - Meeting minutes text output
+   * `@MeetingFileLocation:nvarchar(500) = null` - File location of meeting minutes output
+   * `@RowID bigint out` - The generated row ID
+
+* `dbo.stpUpdateMeeting(@LookupID, @MeetingStartDateTime, @MeetingEndDateTime, @WebExID, @MeetingSubject, @MeetingMinutes, @MeetingFileLocation, @Outcome out)`   Updates an existing Meeting with the specified lookup PK and sets fields to the specified values
+   * `@LookupID:bigint` - Lookup key for the record to update
+   * `@MeetingStart:DateTime = null` - The and and time which meeting starts
+   * `@MeetingEndDateTime:datetime = null` - The date and time meeting ends
+   * `@WebExID:nvarchar(100) = null` - The webex ID (access code) for this meeting
+   * `@MeetingSubject:nvarchar(500) = null` - Subject of this meeting
+   * `@MeetingMinutes:nvarchar(MAX) = null` - Meeting minutes text output
+   * `@MeetingFileLocation:nvarchar(500) = null` - File location of meeting minutes output
+   * `@Outcome int out` - The result of this operation (> 0 if success, < 0 if fail)
+
+
+ 
