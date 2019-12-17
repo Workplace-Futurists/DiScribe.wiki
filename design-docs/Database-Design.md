@@ -51,6 +51,7 @@
    * `@MeetingFileLocation:nvarchar(500) = null` - File location of meeting minutes output
    * `@RowID:int out` - The generated row ID
 
+&nbsp;
 * `dbo.stpUpdateMeeting(@LookupID, @MeetingStartDateTime, @MeetingEndDateTime, @WebExID, @MeetingSubject, @MeetingMinutes, @MeetingFileLocation, @Outcome out)`   Updates an existing Meeting with the specified lookup PK and sets fields to the specified values
    * `@LookupID:bigint` - Lookup key for the record to update
    * `@MeetingStart:DateTime = null` - The and and time which meeting starts
