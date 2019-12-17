@@ -7,7 +7,7 @@
 
 * Twilio API - For Calling in WebEx Meetings, Record Meetings, and Download the Recordings. 
 * WebEx XML Meeting API - For Schedule WebEx Meetings, retrieving meeting participants, start meetings. 
-* Microsoft Graph API - For parsing and sending emails. 
+* Microsoft Graph API - For detecting invite events for meeting scheduled through Outlook, detecting Webex invite emails from meeting scheduled through DiScribe web, and reading event metadata.
 
 ## Transcription and Voice Recognition Component
 
