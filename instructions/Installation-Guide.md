@@ -11,6 +11,9 @@ Our product consists of two components, the 1) the Main.exe runner 2) the Websit
 
 - The Web component is an ASP.net core based website, that you can publish to any Windows server 2016 or later, or Azure services. If you want to deploy a website yourself, please let us know. Otherwise please make use of our existing website: [https://discribe-cs319.westus.cloudapp.azure.com/](https://discribe-cs319.westus.cloudapp.azure.com/)
 
+All the solution related configurations such as databse connection string, Sendgrid API key etc. are stored int he appsettings.xml under the folder where Main.exe is published to. 
+(With an exception: a few configurations for our DiscribeWebMVC website set within source code: "private static SendGridClient Initialize()" function under EmailSender Class under the MeetingControlling project. 
+
 ## Table of Contents
 
 - [Install and Deploy DiScribe](#install-and-deploy-discribe)
