@@ -1,5 +1,12 @@
 Here, we discuss technologies or methodologies we used and we consider worth mentioning. 
 
+## Overall Flow
+- Handling timezones
+
+Since we use a mechanism where **delegated** host known to user, but *actual* host under-the-hood, ensuring the support of multiple time zones is a matter of converting all end-user time zones to and from the **actual** host time zones. We broadcast the actual host timezone in the appsettings.xml in the Main project. Currently it is using the timezone of the WebEx account kengqiangmk@gmail.com, which is Pacific time. Then the **outlook schedule event handler** will convert the timezone of the user who did the scheduling to the time based on the actual host timezone(Pacific time right now), and the Main.exe bot scheduler will convert the actual host timezone(Pacific time right now), to the time zone of the computer where Main.exe is running on. 
+
+**Note right now to schedule from discribewebMVC cannot really support different timezones, it will always assume a timezone same as the actual host timezone**. 
+
 ## Dialer Component
 
 - Ensure the process automated and convenient. 
@@ -29,3 +36,4 @@ We used NAudio .Net library to standardize any audio of other formats to what th
 - passing audio recording from client to server
 
 The audio recording in JavaScript is a data blob, we read the blob asynchronously into a byte array. But depends on the website technology, how the byte array is sent to server is different. For our case, because we are using Microsoft ASP.net technology, it requires byte array to be base-64 encoded when transferred. So we did base-64 encode before sending to server, and base-64 decode on the server after receiving the data. 
+
