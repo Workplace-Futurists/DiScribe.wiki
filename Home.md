@@ -6,7 +6,7 @@ Welcome to the Wiki Site of ***Discribe*** - a Product of team ***Workplace Futu
 
 ### [Release Notes](./release-notes)
 
-### [Source Code Repository](https://gitlab.com/team-workplace-futurists/cs319-2019w1-hsbc/tree/master)
+### [Source Code Repository](https://github.com/Workplace-Futurists/DiScribe)
 
 ### [Installation and Deployment Documentation](./instructions)
 
