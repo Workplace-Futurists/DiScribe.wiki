@@ -1,42 +1,42 @@
 # Technical Design Documents
 
 ## Technical Highlights
-[Technical Highlights](../design-docs/Technical Highlights)
+[Technical Highlights](../Technical%20Highlights)
 
 ## Software Components Design
-[System Architecture Design](../design-docs/System Architecture Design)
+[System Architecture Design](../System%20Architecture%20Design)
 
 ## API Selection and Adoption Design
-[API Selection and Adoption Design](../design-docs/API Selection and Adoption Design) 
+[API Selection and Adoption Design](../API-and-Significant-Libraries-Used) 
 
-## Website structure design - [Kay]
-[Website Structure Design](../design-docs/Website Design)
+## Website structure design
+[Website Structure Design](../Website%20Design)
 
-## Database - [Oloff]
-[Database Design](../design-docs/Database Design)
+## Database
+[Database Design ](../Database%20Design/)
 
-[Database abstraction (DatabaseManager)](../design-docs/DatabaseManager)
+[Database abstraction (DatabaseManager)](../DatabaseManager)
 
-## Dialer Design - [Levana and Ismail]
-[DialerController](../design-docs/Dialer#dialercontroller)
+## Dialer Design
+[DialerController](../Dialer#dialercontroller)
 
-[RecordingController](../design-docs/Dialer#recordingcontroller)
+[RecordingController](../Dialer#recordingcontroller)
 
-## Transcriber Design - [Kay]
-[SpeechTranscriber](../design-docs/Transcriber/#speechtranscriber)
+## Transcriber Design
+[SpeechTranscriber](../Transcriber/#speechtranscriber)
 
-## Voice Recognizer Design - [Oloff]
-[Recognizer](../design-docs/Transcriber#recognizer)
+## Voice Recognizer Design
+[Recognizer](../Transcriber#recognizer)
 
 ## Audio Segmentation and Format Control
-[AudioHandling](../design-docs/AudioHandling)
+[AudioHandling](../AudioHandling)
 
-## Emailing and Meeting Logistics Tools - [Kevin]
-[Email Sender](../design-docs/MeetingManager#emailsender)
+## Emailing and Meeting Logistics Tools
+[Email Sender](../MeetingManager#emailsender)
 
-[Meeting Controller](../design-docs/MeetingManager#meetingcontroller)
+[Meeting Controller](../MeetingManager#meetingcontroller)
 
-[XMLHelper](../design-docs/MeetingManager#xmlhelper)
+[XMLHelper](../MeetingManager#xmlhelper)
 
-## Scheduling Design - [Oloff]
-[Scheduler](../design-docs/Scheduler)
+## Scheduling Design
+[Scheduler](../Scheduler)
