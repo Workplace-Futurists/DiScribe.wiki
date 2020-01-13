@@ -9,29 +9,29 @@ We also provide you with a "start link" email, this way participants do not need
 
 **We support 3 options of schedule a meeting. Please click on one of the 3 links below to see a full schedule - audio recording - start and call in meeting - finish meeting and receive meeting minutes is like.**
 
-### [Option 1. Schedule from our DiscribeWebMVC website](./instructions/User Manual/Schedule-Option1)
+### [Option 1. Schedule from our DiscribeWebMVC website](../Schedule-Option1)
 
-### [Option 2. Schedule from outlook](./instructions/User Manual/Schedule-Option2)
+### [Option 2. Schedule from outlook](../Schedule-Option2)
 
-### [Option 3. Schedule from WebEx website - Not Recommended](./instructions/User Manual/Schedule-Option3) 
+### [Option 3. Schedule from WebEx website - Not Recommended](../Schedule-Option3) 
 
 ## Step 2. Register Audio Profile
 Please click on this link for details: 
 
-### [Register Audio Profile](./instructions/User Manual/Reg-Audio-Profile)
+### [Register Audio Profile](../Reg-Audio-Profile)
 
 ## Step 3. Start and run a Meeting
 Please click on this link for details: 
 
-### [Start and Run a Meeting](./instructions/User Manual/Start-Run-Meeting)
+### [Start and Run a Meeting](../Start-Run-Meeting)
 
 ## Step 4. Finish a Meeting and Receiving Minutes
 Please click on this link for details: 
 
-### [Finish a Meeting and Receiving Minutes](./instructions/User Manual/Finish-Meeting)
+### [Finish a Meeting and Receiving Minutes](../Finish-Meeting)
 
 ## Step 5. Search and Review Past Meeting Minutes on DiscribeWebMVC
 Please click on this link for details:
 
-### [Search and Review Past Meeting Minutes on DiscribeWebMVC](./instructions/Search-Review-Minutes)
+### [Search and Review Past Meeting Minutes on DiscribeWebMVC](../Search-Review-Minutes)
 
