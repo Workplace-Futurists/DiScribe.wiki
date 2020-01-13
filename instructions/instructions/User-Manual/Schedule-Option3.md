@@ -1,6 +1,6 @@
 This option is not recommended as it will not send out automatic meeting start url. And user will have to manually put in user name and password of kengqiangmk@gmail.com onto webex.com. 
 
-//---------------------------------------------------------------------------------------------------
+
 
 # Schedule meeting from WebEx website
 ## Step1. Head to https://www.webex.com, 
