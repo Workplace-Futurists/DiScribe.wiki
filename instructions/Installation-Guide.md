@@ -98,7 +98,7 @@ Since we have made our Main.exe schedule project to reference this webiste that 
 - Make sure you have access to a hosting service (we use Azure)
 - If you are deploying to Azure service or Azure virtual machine, please make sure you have an Azure account 
 
-- ***Note if you are deploying to your own hosting service, please let us know, we need to change some Main.exe settings for you to point to the right website***. 
+- ***Note if you are deploying to your own hosting service, please change config settings for you to point to the right website***. 
 
 - ***Also note, you will need to registered a https certificate to ensure our Audio registration recording to work***
 
