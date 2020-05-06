@@ -14,7 +14,7 @@ Welcome to the Wiki Site of ***Discribe*** - a Product of team ***Workplace Futu
 
 ### [Project Management Documents](./Project-Management-Documents)
 
-### [Difficulties Encountered, Experience Gained, Lessons Gained](./Experiences-Gained-and-Lessons-Learned)
+### [Difficulties Encountered, Experience Gained, Lessons Gained](./Difficulties-and-Experiences-Gained)
 
 ## Course Goal Achievements
 
