@@ -1,42 +1,42 @@
 # Technical Design Documents
 
 ## Technical Highlights
-[Technical Highlights](../Technical%20Highlights)
+[Technical Highlights](./Technical%20Highlights)
 
 ## Software Components Design
-[System Architecture Design](../System%20Architecture%20Design)
+[System Architecture Design](./System%20Architecture%20Design)
 
 ## API Selection and Adoption Design
-[API Selection and Adoption Design](../API-and-Significant-Libraries-Used) 
+[API Selection and Adoption Design](./API-and-Significant-Libraries-Used) 
 
 ## Website structure design
-[Website Structure Design](../Website%20Design)
+[Website Structure Design](./Website%20Design)
 
 ## Database
-[Database Design ](../Database%20Design/)
+[Database Design ](./Database%20Design/)
 
-[Database abstraction (DatabaseManager)](../DatabaseManager)
+[Database abstraction (DatabaseManager)](./DatabaseManager)
 
 ## Dialer Design
-[DialerController](../Dialer#dialercontroller)
+[DialerController](./Dialer#dialercontroller)
 
-[RecordingController](../Dialer#recordingcontroller)
+[RecordingController](./Dialer#recordingcontroller)
 
 ## Transcriber Design
-[SpeechTranscriber](../Transcriber/#speechtranscriber)
+[SpeechTranscriber](./Transcriber/#speechtranscriber)
 
 ## Voice Recognizer Design
-[Recognizer](../Transcriber#recognizer)
+[Recognizer](./Transcriber#recognizer)
 
 ## Audio Segmentation and Format Control
-[AudioHandling](../AudioHandling)
+[AudioHandling](./AudioHandling)
 
 ## Emailing and Meeting Logistics Tools
-[Email Sender](../MeetingManager#emailsender)
+[Email Sender](./MeetingManager#emailsender)
 
-[Meeting Controller](../MeetingManager#meetingcontroller)
+[Meeting Controller](./MeetingManager#meetingcontroller)
 
-[XMLHelper](../MeetingManager#xmlhelper)
+[XMLHelper](./MeetingManager#xmlhelper)
 
 ## Scheduling Design
-[Scheduler](../Scheduler)
+[Scheduler](./Scheduler)
