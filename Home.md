@@ -4,19 +4,19 @@ Welcome to the Wiki Site of ***Discribe*** - a Product of team ***Workplace Futu
 
 ## Sections
 
-### [Release Notes](./release-notes)
+### [Release Notes](./wiki/release-notes)
 
 ### [Source Code Repository](https://github.com/Workplace-Futurists/DiScribe)
 
-### [Installation and Deployment Documentation](./instructions)
+### [Installation and Deployment Documentation](./wiki/instructions)
 
-### [Technical Design Documentation](./design-docs)
+### [Technical Design Documentation](./wiki/design-docs)
 
-### [Project Management Documents](./Project-Management-Documents)
+### [Project Management Documents](./wiki/Project-Management-Documents)
 
-### [Difficulties Encountered, Experience Gained, Lessons Gained](./Difficulties-and-Experiences-Gained)
+### [Difficulties Encountered, Experience Gained, Lessons Gained](./wiki/Difficulties-and-Experiences-Gained)
 
-## Course Goal Achievements
+## Project Goal Achievements
 
 List below is Created Based on the Original CS 319 HSBC Project Briefing
 (Ticks means acheived - We acheived all goals). 
